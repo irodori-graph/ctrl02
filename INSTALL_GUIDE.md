@@ -52,21 +52,22 @@ CTRL/02が自分で勝手に管理者になることはありません。
 | 連携 | 設定のしかた |
 |---|---|
 | OBS | OBSの「ツール」→「WebSocketサーバー設定」でサーバーを有効にし、ポートとパスワードを「連携」に入れる |
-| YouTubeのコメント | Google CloudでYouTube Data API v3を有効にしてAPIキーを作る。「連携」にチャンネル（@ハンドル）とAPIキーを入れる。無料の上限の目安は1日約3時間分 |
-| Twitchのコメント | dev.twitch.tvでアプリを登録する（クライアントのタイプは「公開」）。Client IDを「連携」に貼って保存し、「Twitchにログイン」を押して、表示されたコードを twitch.tv/activate で入れる |
-| Discordのボイス | discord.com/developers/applications でアプリを作り、「OAuth2」の「Redirects」に `http://localhost` を足し、「App Testers」に自分を入れる。Client IDとClient Secretを「連携」に入れ、Discordを起動したまま「Discordで許可」を押す |
+| YouTubeのコメント | 「連携 › YouTube」の3つの手順のボタンで、Google Cloudのページを開いてAPIキーを作る（無料・はじめに1回だけ）。チャンネル（@ハンドル）とAPIキーを入れる。無料の上限の目安は1日約3時間分 |
+| Twitchのコメント | 「連携 › Twitch」にチャンネル名（twitch.tv/の後ろ）を入れて保存するだけ。ログインもアプリの登録も要らない |
+| Discord | discord.com/developers/applications でアプリを作り、「OAuth2」の「Redirects」に `http://localhost` を足す。Client IDとClient Secretを「連携 › Discord」に入れて保存し、Discordを起動したまま「Discordで許可」を押す。1.0で許可した人も、もう一度押す |
 | 予定表 | Googleカレンダーの設定の「iCal形式の非公開URL」、Outlookの「カレンダーを公開」のICS、iCloudの「公開カレンダー」のアドレスをコピーする。「＋ カレンダーを追加」で名前と色を決め、アドレスを貼って保存する |
 
 - コメントと予定表は読むだけで、投稿や予定の変更はしません。
-- Discordのボイスの読み取りと操作は、Discordが「承認されたアプリ向け」としているため、App Testersに入れても断られることがあります。その時は、Discordのキー設定にショートカットを登録し、CTRL/02のショートカットのボタンで押してください。
+- Discordのアプリを作った本人のアカウントなら、「App Testers」に足さなくても使えます。ほかの人のアカウントで使う時だけ、その人を足してください。Discordが「承認されたアプリ向け」としている機能なので、断られることがあります。その時は、Discordのキー設定にショートカットを登録し、CTRL/02のショートカットのボタンで押してください。
 
 ## 6. 通信と保存されるもの
 
-- **インターネットへの通信**: 上の連携を使う時だけです。宛先はコードで決めた次の所だけで、ほかへはつなぎません。
+- **インターネットへの通信**: 上の連携と、部品「YouTube映像」を使う時だけです。宛先はコードで決めた次の所だけで、ほかへはつなぎません。
   - `www.googleapis.com/youtube/v3`
-  - `id.twitch.tv/oauth2`・`api.twitch.tv/helix`・`eventsub.wss.twitch.tv`
-  - `discord.com/api/oauth2/token`
+  - `irc-ws.chat.twitch.tv`（Twitchのチャット。名乗らずに読むだけ）
+  - `discord.com/api/oauth2/token` と `cdn.discordapp.com/avatars/`（参加者のアイコン画像）
   - `calendar.google.com`・`outlook.office365.com`・`outlook.live.com`・`*.icloud.com`
+  - 部品「YouTube映像」: `www.youtube-nocookie.com`（動画を押した時だけ、YouTubeの公式の埋め込み）と `i.ytimg.com`（一覧のサムネイル画像）
 - **同じPCの中**: OBS（WebSocket）とDiscordアプリ（ローカルRPC）とつながります。
 - **秘密の値**: APIキー・ログイン情報・パスワード・カレンダーのアドレスは、Windowsの資格情報マネージャーにだけ保存します（名前は `CTRL02/…`）。設定ファイルや書き出しには入りません。
 - **設定の保存場所**: `%APPDATA%\com.irodorigraph.ctrl02`（設定・バックアップ・アイコンや壁紙の画像）。

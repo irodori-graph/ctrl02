@@ -19,6 +19,13 @@ CTRL/02の配布物（Windowsのインストーラー）には、次の第三者
 | IBM Plex Sans JP | Version 1.001 | SIL Open Font License 1.1（fonts/IBMPlexSansJP-OFL.txt） |
 | IBM Plex Sans JP | Version 1.001 | SIL Open Font License 1.1（fonts/IBMPlexSansJP-OFL.txt） |
 
+## アイコンのロゴ（38件）
+
+内蔵アイコンのロゴの形は Simple Icons（simple-icons@16.41.0（CC0 1.0）、https://simpleicons.org/）から取り込み、1色で表示しています。
+各ロゴ・名前は各社の商標または登録商標です。CTRL/02は各社が提供・承認するものではありません。ロゴは、そのサービスを開くボタンの目印として使っています。
+
+Zoom・Google Meet・LINE・Gmail・Notion・Asana・Trello・Jira・Miro・Google カレンダー・Google ドライブ・Google ドキュメント・Google スプレッドシート・Dropbox・Box・Figma・Blender・Cinema 4D・DaVinci Resolve・Unity・Unreal Engine・GitHub・Obsidian・Claude・Gemini・YouTube・Twitch・X・Instagram・TikTok・ニコニコ・Spotify・Apple Music・Netflix・Steam・Discord・OBS Studio・VRChat
+
 ## Rustの部品（268件）
 
 | 名前 | 版 | ライセンス |
