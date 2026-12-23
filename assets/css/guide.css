@@ -1,0 +1,545 @@
+/* CTRL/02 の機能ガイド。色・間隔・文字の型は site.css のものを使い、ここには差分だけを書く。
+   形: 左に見本の画面と章の目次（止まる）、中央に読む列、右にメニュー。 */
+
+.guide {
+  --column: 600px;
+  --rail: 136px;
+}
+.guide [id] {
+  scroll-margin-top: var(--sp-400);
+}
+/* 読み込み時に列を動かさない（直接のリンクで開いた時の位置がずれるため）。 */
+.guide .column {
+  animation: none;
+}
+/* 出てくる時に上下へ動かさない（リンクで移った時の位置がずれるため）。 */
+.js.js .guide .reveal-item {
+  translate: none;
+}
+.guide dd,
+.card-what {
+  text-wrap: pretty;
+  word-break: auto-phrase;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ───── 左: 見本の画面と目次 ───── */
+.guide-pane {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: var(--sp-300);
+  padding: var(--sp-500);
+}
+.guide-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-100);
+}
+.guide-brand .caption-3 {
+  color: var(--accent);
+}
+.stage {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--sp-200);
+  min-height: 0;
+}
+.stage-frame {
+  width: min(100%, 640px, calc((100vh - 360px) * 4 / 3));
+}
+.stage-frame img {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 32px 90px -30px rgb(103 232 249 / 38%);
+  transition: opacity 180ms var(--ease);
+}
+.stage-frame img.is-changing {
+  opacity: 0;
+}
+.stage figcaption {
+  color: var(--muted-ink);
+}
+.chapters ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 var(--sp-300);
+}
+.chapters a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 var(--sp-100);
+  align-items: baseline;
+  min-height: 56px;
+  padding: var(--sp-100) 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 300ms var(--ease), border-color 300ms var(--ease);
+}
+.nav-num {
+  font-family: "Doto", var(--font);
+  font-weight: 800;
+}
+.nav-en {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+.chapters .nav-ja {
+  grid-column: 2;
+}
+.chapters a:hover,
+.chapters a[aria-current] {
+  color: var(--text);
+}
+.chapters a[aria-current] {
+  border-color: var(--accent);
+}
+.chapters a[aria-current] .nav-num {
+  color: var(--accent);
+}
+.chapter-bar {
+  display: none;
+}
+
+/* ───── 冒頭 ───── */
+.chapter-bar + .panel {
+  border-radius: 40px 40px 0 0;
+}
+.guide-hero {
+  display: grid;
+  gap: var(--sp-200);
+}
+.guide-hero .section-ja {
+  text-align: left;
+}
+.guide-hero .hero-title {
+  justify-items: start;
+  gap: 0;
+  letter-spacing: -0.03em;
+}
+.guide-hero .hero-ja {
+  color: inherit;
+}
+
+/* やりたいことから選ぶ */
+.recipes > .title-1 {
+  margin-bottom: var(--sp-300);
+}
+.recipe-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--sp-400);
+}
+.recipe {
+  display: grid;
+  align-content: start;
+  gap: var(--sp-75);
+  padding: var(--sp-300) 0;
+  border-top: 1px solid var(--card-line);
+}
+.recipe .body-6,
+.recipe-need {
+  color: var(--muted-ink);
+}
+.recipe-need a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+.chips,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-75);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--sp-200);
+  border: 1px solid rgb(103 232 249 / 30%);
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 300ms var(--ease), border-color 300ms var(--ease), color 300ms var(--ease);
+}
+.chip:hover {
+  border-color: var(--accent);
+}
+.chip[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.go {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+/* ───── 章 ───── */
+.chapter .section-ja,
+.chapter .section-en {
+  text-align: left;
+}
+.chapter .section-en {
+  margin-bottom: var(--sp-300);
+}
+.lead {
+  margin-bottom: var(--sp-600);
+}
+.chapter > .note {
+  margin-top: var(--sp-500);
+}
+.topic {
+  display: grid;
+  gap: var(--sp-200);
+  padding: var(--sp-600) 0;
+  border-top: 1px solid var(--card-line);
+}
+.topic:last-child {
+  padding-bottom: 0;
+}
+.topic .body-3,
+.lead {
+  color: #c6d3d8;
+}
+.how-list {
+  display: grid;
+  gap: var(--sp-75);
+  padding: 0;
+  list-style: none;
+  counter-reset: how;
+}
+.how-list li {
+  position: relative;
+  padding-left: var(--sp-400);
+  counter-increment: how;
+}
+.how-list li::before {
+  content: counter(how);
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+.how-list a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+.how-list code {
+  padding: var(--sp-25) var(--sp-75);
+  border-radius: 6px;
+  background: var(--bg);
+  font-size: 0.875em;
+}
+.topic .how-list {
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+.note {
+  display: grid;
+  gap: var(--sp-50);
+  padding: var(--sp-200);
+  border-radius: 12px;
+  background: rgb(103 232 249 / 6%);
+  color: #c6d3d8;
+}
+.note-label {
+  color: var(--accent);
+}
+.defs {
+  display: grid;
+  margin: 0;
+}
+.defs > div {
+  display: grid;
+  grid-template-columns: 144px 1fr;
+  gap: var(--sp-200);
+  padding: var(--sp-100) 0;
+  border-top: 1px dashed var(--card-line);
+}
+.defs dd {
+  margin: 0;
+  color: #c6d3d8;
+}
+.inline-shot {
+  border: 1px solid var(--card-line);
+  border-radius: 12px;
+}
+.step .inline-shot {
+  margin-top: var(--sp-200);
+}
+
+/* デッキの見かた */
+.anatomy-pic {
+  position: relative;
+}
+.anatomy-pic img {
+  border: 1px solid var(--card-line);
+  border-radius: 12px;
+}
+.pin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin: -11px 0 0 -11px;
+  border-radius: 9999px;
+  background: var(--live);
+  color: #1c0207;
+  font-size: 0.75rem;
+  font-weight: 700;
+  box-shadow: 0 0 0 3px rgb(11 17 20 / 70%);
+}
+.legend {
+  display: grid;
+  gap: var(--sp-75);
+  padding: 0;
+  list-style: none;
+  counter-reset: pin;
+}
+.legend li {
+  position: relative;
+  padding-left: var(--sp-400);
+  color: #c6d3d8;
+  counter-increment: pin;
+}
+.legend strong {
+  color: var(--text);
+  font-weight: 500;
+}
+.legend li::before {
+  content: counter(pin);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--live);
+  color: #1c0207;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* ───── 部品の一覧 ───── */
+.filters {
+  margin-bottom: var(--sp-500);
+}
+.group + .group {
+  margin-top: var(--sp-700);
+}
+.group-title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-100);
+  margin-bottom: var(--sp-200);
+}
+.count {
+  color: var(--muted-ink);
+}
+.pick {
+  margin-bottom: var(--sp-200);
+  color: var(--muted-ink);
+}
+.guide .cards {
+  gap: var(--sp-100);
+}
+.card-what {
+  color: var(--muted-ink);
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-75);
+  margin-top: var(--sp-75);
+}
+.new,
+.need {
+  display: inline-block;
+  padding: var(--sp-25) var(--sp-75);
+  border-radius: 6px;
+}
+.new {
+  background: var(--accent);
+  color: var(--on-accent);
+  letter-spacing: 0.02em;
+}
+.topic .new {
+  margin-left: var(--sp-100);
+  vertical-align: 3px;
+}
+.need {
+  border: 1px solid #3a4c54;
+  color: #c6d3d8;
+}
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-75);
+  margin: 0;
+}
+.actions > div {
+  padding: var(--sp-100);
+  border-radius: 8px;
+  background: var(--ink);
+}
+.actions dd {
+  margin: 0;
+  color: var(--muted-ink);
+}
+
+.faq-head {
+  margin-top: var(--sp-700);
+}
+.faq-more {
+  margin-top: var(--sp-200);
+}
+.guide .menu ul {
+  gap: var(--sp-200);
+}
+.guide .menu-en {
+  font-size: 2.25rem;
+}
+
+/* 広い画面では、画像は左の面に出す（JavaScriptがある時だけ）。 */
+@media (min-width: 1181px) {
+  .js .inline-shot {
+    display: none;
+  }
+}
+
+/* ───── 狭い画面: 1列。画像は各項目の中、目次は上の帯 ───── */
+@media (max-width: 1180px) {
+  .guide .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .guide [id] {
+    scroll-margin-top: 88px;
+  }
+  .guide-pane {
+    position: static;
+    display: block;
+    height: auto;
+    padding: var(--sp-200) var(--sp-300);
+  }
+  .stage,
+  .chapters {
+    display: none;
+  }
+  .guide .column {
+    width: min(100%, 680px);
+    margin-inline: auto;
+    padding-top: 0;
+  }
+  .guide .side-rail {
+    position: fixed;
+    top: var(--sp-100);
+    right: var(--sp-200);
+    height: auto;
+    padding: 0;
+  }
+  .guide .rail-text {
+    display: none;
+  }
+  .guide .menu-toggle {
+    width: 48px;
+    height: 48px;
+  }
+  .guide .menu-toggle span {
+    left: 15px;
+    right: 15px;
+  }
+  .chapter-bar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: block;
+    margin-inline: calc(50% - 50vw);
+    padding: var(--sp-100) 80px var(--sp-100) var(--sp-200);
+    background: rgb(0 0 0 / 92%);
+  }
+  .chapter-bar ol {
+    position: relative;
+    display: flex;
+    gap: var(--sp-50);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .chapter-bar ol::-webkit-scrollbar {
+    display: none;
+  }
+  .chapter-bar a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 var(--sp-100);
+    border-radius: 9999px;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .chapter-bar .nav-num,
+  .chapter-bar .nav-en {
+    display: none;
+  }
+  .chapter-bar .nav-ja {
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+  .chapter-bar a[aria-current] {
+    background: rgb(103 232 249 / 14%);
+    color: var(--text);
+  }
+}
+@media (max-width: 560px) {
+  .recipe-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .defs > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-25);
+  }
+  .step {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: var(--sp-200);
+  }
+  .step-num {
+    width: 48px;
+    height: 48px;
+  }
+  .steps::before {
+    left: 22px;
+  }
+  .pin {
+    width: 18px;
+    height: 18px;
+    margin: -9px 0 0 -9px;
+    font-size: 0.625rem;
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>機能ガイド ｜ CTRL/02</title>
+<meta name="description" content="CTRL/02でできることと、使い方のガイド。はじめかた、23種類の部品、OBS・YouTube・Twitch・Discord・カレンダーのつなぎ方。">
+<link rel="canonical" href="https://irodori-graph.github.io/ctrl02/guide/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://irodori-graph.github.io/ctrl02/guide/">
+<meta property="og:title" content="機能ガイド ｜ CTRL/02">
+<meta property="og:description" content="置く。つなぐ。使いこなす。CTRL/02でできることと、使い方のガイド。">
+<meta property="og:image" content="https://irodori-graph.github.io/ctrl02/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" href="../assets/fonts/Geist-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/guide.css">
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/guide.js" defer></script>
+</head>
+<body class="guide">
+<a class="skip-link button-sm" href="#main">本文へ移動</a>
+<div class="layout">
+<header class="guide-pane" id="top">
+<p class="guide-brand"><a class="wordmark" href="../index.html" aria-label="CTRL/02 の紹介ページへ">CTRL/02</a><span class="caption-3">GUIDE</span></p>
+<figure class="stage"><div class="stage-frame"><img id="stage-img" src="../assets/img/guide/page-Sound.webp" width="1920" height="540" alt="デッキ全体の画面。"></div>
+<figcaption class="caption-1" id="stage-label">デッキ</figcaption></figure>
+<nav class="chapters" aria-label="章"><ol role="list"><li><a href="#start" data-nav="start"><span class="nav-num">01</span><span class="nav-en" lang="en">START</span><span class="nav-ja caption-5">はじめる</span></a></li>
+<li><a href="#basics" data-nav="basics"><span class="nav-num">02</span><span class="nav-en" lang="en">BASICS</span><span class="nav-ja caption-5">基本の操作</span></a></li>
+<li><a href="#widgets" data-nav="widgets"><span class="nav-num">03</span><span class="nav-en" lang="en">WIDGETS</span><span class="nav-ja caption-5">部品の一覧</span></a></li>
+<li><a href="#customize" data-nav="customize"><span class="nav-num">04</span><span class="nav-en" lang="en">CUSTOMIZE</span><span class="nav-ja caption-5">自分用にする</span></a></li>
+<li><a href="#connect" data-nav="connect"><span class="nav-num">05</span><span class="nav-en" lang="en">CONNECT</span><span class="nav-ja caption-5">つなぐ</span></a></li>
+<li><a href="#help" data-nav="help"><span class="nav-num">06</span><span class="nav-en" lang="en">HELP</span><span class="nav-ja caption-5">安心と、困った時</span></a></li>
+</ol>
+</nav>
+</header>
+<main class="column" id="main">
+<nav class="chapter-bar" aria-label="章（横に動かせます）"><ol role="list"><li><a href="#start" data-nav="start"><span class="nav-num">01</span><span class="nav-en" lang="en">START</span><span class="nav-ja caption-5">はじめる</span></a></li>
+<li><a href="#basics" data-nav="basics"><span class="nav-num">02</span><span class="nav-en" lang="en">BASICS</span><span class="nav-ja caption-5">基本の操作</span></a></li>
+<li><a href="#widgets" data-nav="widgets"><span class="nav-num">03</span><span class="nav-en" lang="en">WIDGETS</span><span class="nav-ja caption-5">部品の一覧</span></a></li>
+<li><a href="#customize" data-nav="customize"><span class="nav-num">04</span><span class="nav-en" lang="en">CUSTOMIZE</span><span class="nav-ja caption-5">自分用にする</span></a></li>
+<li><a href="#connect" data-nav="connect"><span class="nav-num">05</span><span class="nav-en" lang="en">CONNECT</span><span class="nav-ja caption-5">つなぐ</span></a></li>
+<li><a href="#help" data-nav="help"><span class="nav-num">06</span><span class="nav-en" lang="en">HELP</span><span class="nav-ja caption-5">安心と、困った時</span></a></li>
+</ol>
+</nav>
+<section class="panel panel-cyan guide-hero" aria-labelledby="guide-title">
+<p class="section-ja title-4">CTRL/02 機能ガイド</p>
+<h1 class="hero-title" id="guide-title" lang="en"><span>PLACE.</span><span>CONNECT.</span><span>PLAY.</span></h1>
+<p class="hero-ja title-1">置く。つなぐ。使いこなす。</p>
+<p class="body-3">できることと、使い方をまとめました。<br>バージョン1.1.0の内容です。</p>
+</section>
+<section class="panel panel-ink recipes" id="recipes" aria-labelledby="recipes-title">
+<h2 class="title-1" id="recipes-title">やりたいことから選ぶ</h2>
+<ul class="recipe-list" role="list"><li class="recipe"><h3 class="title-2">音をそろえる</h3>
+<p class="body-6">ゲームは下げて、通話ははっきり。</p>
+<div class="chips"><a class="chip caption-1" href="#w-volume">音量ミキサー</a><a class="chip caption-1" href="#w-output_meter">出力ピークメーター</a></div>
+<p class="caption-5 recipe-need">音の棒は、「連携 › 音・PC」でオンにすると動きます。</p>
+</li>
+<li class="recipe"><h3 class="title-2">曲と動画を流す</h3>
+<p class="body-6">手元で曲を送り、横で動画を流す。</p>
+<div class="chips"><a class="chip caption-1" href="#w-media_player">レコードプレイヤー</a><a class="chip caption-1" href="#w-youtube">YouTube映像</a></div>
+<p class="caption-5 recipe-need">準備は不要です。</p>
+</li>
+<li class="recipe"><h3 class="title-2">配信を回す</h3>
+<p class="body-6">開始も、シーンも、コメントも1枚で。</p>
+<div class="chips"><a class="chip caption-1" href="#w-stream_control">配信コントロール</a><a class="chip caption-1" href="#w-obs">OBS状態・操作</a><a class="chip caption-1" href="#w-obs_mixer">配信ミキサー</a><a class="chip caption-1" href="#w-stream_chat">配信コメント</a></div>
+<p class="caption-5 recipe-need">先に<a href="#connect-obs">OBS</a>と<a href="#connect-youtube">コメント</a>をつなぎます。</p>
+</li>
+<li class="recipe"><h3 class="title-2">通話を見る</h3>
+<p class="body-6">誰が話しているか、ひと目で。</p>
+<div class="chips"><a class="chip caption-1" href="#w-discord_voice">Discordボイス</a><a class="chip caption-1" href="#w-discord_messages">Discordメッセージ</a></div>
+<p class="caption-5 recipe-need">先に<a href="#connect-discord">Discord</a>をつなぎます。</p>
+</li>
+<li class="recipe"><h3 class="title-2">制作を速くする</h3>
+<p class="body-6">よく使うキーを、大きなボタンに。</p>
+<div class="chips"><a class="chip caption-1" href="#w-action">操作ボタン</a></div>
+<p class="caption-5 recipe-need">ツールごとに並びを替えるなら<a href="#profiles">プロファイル</a>へ。</p>
+</li>
+<li class="recipe"><h3 class="title-2">予定と時間を見る</h3>
+<p class="body-6">次の予定まで、あと何分か。</p>
+<div class="chips"><a class="chip caption-1" href="#w-schedule">予定表</a><a class="chip caption-1" href="#w-timer">タイマー</a><a class="chip caption-1" href="#w-calendar">時計・カレンダー</a></div>
+<p class="caption-5 recipe-need">予定表だけ、先に<a href="#connect-schedule">カレンダー</a>をつなぎます。</p>
+</li>
+</ul>
+<p><a class="go caption-1" href="#trouble">うまく動かない時はこちら</a></p>
+</section>
+
+<section class="panel panel-ink chapter" id="start" data-chapter="start" data-shot="page-Sound" data-label="デッキ" data-alt="デッキの画面。" aria-labelledby="start-t"><p class="section-ja title-4">01　はじめる</p>
+<h2 class="section-en" id="start-t" lang="en">START</h2>
+<p class="lead body-3">入れてから、デッキが出るまで。3つだけです。</p>
+<ol class="steps" role="list">
+<li class="step"><span class="step-num" aria-hidden="true">01</span><div><h3 class="title-2">入れる</h3>
+<p class="body-6">インストーラーを開いて「自分だけ」を選びます。管理者の権限は要りません。</p>
+</div>
+</li>
+<li class="step" data-shot="e-display" data-label="編集画面「表示」" data-alt="編集画面「表示」。モニターとデッキの大きさを選ぶ。"><span class="step-num" aria-hidden="true">02</span><div><h3 class="title-2">モニターを選ぶ</h3>
+<p class="body-6">編集画面の「表示」で「モニターを列挙」を押し、デッキを置くサブモニターを選びます。</p>
+<img class="inline-shot" src="../assets/img/guide/e-display.webp" width="1280" height="960" loading="lazy" alt="編集画面「表示」。"></div>
+</li>
+<li class="step"><span class="step-num" aria-hidden="true">03</span><div><h3 class="title-2">保存する</h3>
+<p class="body-6">右上の「保存」を押すと、デッキが出ます。HOMEには見本の部品が入っているので、そのまま触れます。</p>
+</div>
+</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」。インストーラーに電子署名がまだないために出る案内です。</p>
+<p><a class="go caption-1" href="https://github.com/irodori-graph/ctrl02/blob/main/INSTALL_GUIDE.md">入れ方・更新・削除の詳しい手順（導入ガイド）</a></p>
+</section>
+<section class="panel panel-ink2 chapter" id="basics" data-chapter="basics" data-shot="page-Sound" data-label="デッキ" data-alt="デッキの画面。" aria-labelledby="basics-t"><p class="section-ja title-4">02　基本の操作</p>
+<h2 class="section-en" id="basics-t" lang="en">BASICS</h2>
+<p class="lead body-3">デッキは指で、中身を変えるのは編集画面で。まずはこの2つです。</p>
+<article class="topic" id="deck" data-shot="page-Sound" data-label="デッキ" data-alt="デッキ全体の画面。"><h3 class="title-1">デッキの見かた</h3>
+<figure class="anatomy"><div class="anatomy-pic"><img src="../assets/img/guide/page-Sound.webp" width="1920" height="540" alt="デッキ全体。左端につまみ、下に細い帯がある。"><span class="pin" style="left:1.2%;top:50%" aria-hidden="true">1</span><span class="pin" style="left:1.9%;top:94.2%" aria-hidden="true">2</span><span class="pin" style="left:29%;top:94.2%" aria-hidden="true">3</span><span class="pin" style="left:88%;top:94.2%" aria-hidden="true">4</span><span class="pin" style="left:98%;top:94.2%" aria-hidden="true">5</span></div>
+</figure>
+<ol class="legend body-6"><li><strong>PROFILES</strong>　引き出すと、プロファイルの一覧</li>
+<li><strong>つかむ所</strong>　押したまま動かすと、窓が動く</li>
+<li><strong>ページの印</strong>　いまの場所。押すとそのページへ</li>
+<li><strong>プロファイル</strong>　いま使っている並び</li>
+<li><strong>設定</strong>　編集画面を開く</li>
+</ol>
+</article>
+<article class="topic" id="touch" data-shot="page-Live2" data-label="デッキ" data-alt="デッキの画面。"><h3 class="title-1">押す・払う・長押し</h3>
+<img class="inline-shot" src="../assets/img/guide/page-Live2.webp" width="1920" height="540" loading="lazy" alt="デッキの画面。"><dl class="defs body-6"><div><dt class="title-3">押す</dt><dd>ボタンを実行。指を動かした時は、押したことになりません。</dd></div>
+<div><dt class="title-3">横に払う</dt><dd>となりのページへ。動いている間と、端で切れている部品は押せません。</dd></div>
+<div><dt class="title-3">長押し</dt><dd>配信の開始・停止と、通話から抜ける時だけ。1.2秒押し続けます。</dd></div>
+</dl>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>払った時の動きは「表示」で選べます。1ページずつ止まる「ページ送り」か、好きな所で止まる「自由」です。</p>
+</article>
+<article class="topic" id="editor" data-shot="e-layout" data-label="編集画面「配置」" data-alt="編集画面「配置」の画面。"><h3 class="title-1">部品を並べる</h3>
+<img class="inline-shot" src="../assets/img/guide/e-layout.webp" width="1280" height="960" loading="lazy" alt="編集画面「配置」の画面。"><ol class="how-list body-6"><li>「配置」を開き、「＋ パネルを追加」から部品を選ぶ</li>
+<li>ドラッグで動かし、選んだパネルの右下で大きさを変える</li>
+<li>右の欄で名前やアイコンを決め、「保存」を押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>保存するまでデッキは変わりません。間違えたら上の矢印で元に戻すか、「破棄」でやり直せます。編集画面を閉じてもアプリは動き続けます。終わる時は、画面右下のトレイから「CTRL/02を終了」。</p>
+</article>
+<article class="topic" id="templates" data-shot="e-catalog" data-label="編集画面「パネルを追加」" data-alt="編集画面「パネルを追加」の画面。"><h3 class="title-1">ひな形から作る</h3>
+<img class="inline-shot" src="../assets/img/guide/e-catalog.webp" width="1280" height="960" loading="lazy" alt="編集画面「パネルを追加」の画面。"><p class="body-3">ゼロから並べなくても大丈夫。「パネルを追加」の上に、できあがった並びがあります。</p>
+<dl class="defs body-6"><div><dt class="title-3">Compact / Hi-Fi</dt><dd>時計・プレイヤー・メーターの1ページ</dd></div>
+<div><dt class="title-3">AUDIO / 配信</dt><dd>音の操作、または配信の部品をまとめたプロファイル</dd></div>
+<div><dt class="title-3">Game / FF14</dt><dd>ゲーム用のキーを並べたプロファイル。FF14はホットバー用のボタン付き</dd></div>
+</dl>
+</article>
+<article class="topic" id="window" data-shot="e-display" data-label="編集画面「表示」" data-alt="編集画面「表示」の画面。"><h3 class="title-1">大きさを変える</h3>
+<img class="inline-shot" src="../assets/img/guide/e-display.webp" width="1280" height="960" loading="lazy" alt="編集画面「表示」の画面。"><p class="body-3">「表示」で、横長ウィンドウのS・M・Lか、全画面を選びます。横長ウィンドウは、端をつかんで好きな大きさにもできます。</p>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>元に戻す時は「S/M/Lの大きさに戻す」を押します。</p>
+</article>
+</section>
+<section class="panel panel-ink chapter" id="widgets" data-chapter="widgets" data-shot="page-Keys" data-label="操作ボタン" data-alt="操作ボタンの画面。" aria-labelledby="widgets-t"><p class="section-ja title-4">03　部品の一覧</p>
+<h2 class="section-en" id="widgets-t" lang="en">WIDGETS</h2>
+<p class="lead body-3">置ける部品は23種類。名前を押すと、使い方が開きます。</p>
+<div class="filters" role="group" aria-label="部品の種類で絞り込む"><button type="button" class="chip caption-1" data-filter="all" aria-pressed="true">すべて</button><button type="button" class="chip caption-1" data-filter="action" aria-pressed="false">操作</button><button type="button" class="chip caption-1" data-filter="media" aria-pressed="false">メディア・音量</button><button type="button" class="chip caption-1" data-filter="live" aria-pressed="false">配信</button><button type="button" class="chip caption-1" data-filter="talk" aria-pressed="false">コミュニケーション</button><button type="button" class="chip caption-1" data-filter="time" aria-pressed="false">日時・PC情報</button><button type="button" class="chip caption-1" data-filter="ff14" aria-pressed="false">FF14</button></div>
+<p class="sr-only" role="status" id="filter-status"></p>
+<section class="group" id="g-action" data-group="action" aria-labelledby="gt-action"><h3 class="group-title title-1" id="gt-action">操作<span class="count caption-4">1</span></h3>
+<div class="cards"><details class="card" id="w-action" data-shot="page-Keys" data-label="操作ボタン" data-alt="「操作ボタン」の画面。">
+<summary><span class="card-en caption-3">SHORTCUT</span><span class="card-ja title-2">操作ボタン</span><span class="card-what body-6">1回押すだけで、決めた操作をひとつ実行します。選べる動作は12種類あります。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/page-Keys.webp" width="1920" height="540" loading="lazy" alt="「操作ボタン」の画面。"><ol class="how-list body-6"><li>「配置」で「＋ ボタン」を押す</li>
+<li>「押したときの動作」を選んで、キーやアプリを決める</li>
+<li>名前とアイコンを付けて「保存」</li>
+</ol>
+<dl class="actions"><div><dt class='title-4'>ショートカット</dt><dd class='caption-5'>キー操作を送る</dd></div>
+<div><dt class='title-4'>文字入力</dt><dd class='caption-5'>定型文やパスワードを入れる</dd></div>
+<div><dt class='title-4'>アプリ起動</dt><dd class='caption-5'>アプリを開く</dd></div>
+<div><dt class='title-4'>ファイル/フォルダー</dt><dd class='caption-5'>既定のアプリで開く</dd></div>
+<div><dt class='title-4'>Webページ</dt><dd class='caption-5'>ブラウザで開く</dd></div>
+<div><dt class='title-4'>メディア操作</dt><dd class='caption-5'>再生・停止・曲送り</dd></div>
+<div><dt class='title-4'>音量</dt><dd class='caption-5'>決めた音量にする</dd></div>
+<div><dt class='title-4'>マクロ</dt><dd class='caption-5'>複数の操作を順に</dd></div>
+<div><dt class='title-4'>OBS</dt><dd class='caption-5'>録画・シーン</dd></div>
+<div><dt class='title-4'>ワークスペース</dt><dd class='caption-5'>窓の配置を戻す</dd></div>
+<div><dt class='title-4'>プロファイル固定</dt><dd class='caption-5'>並びを切り替える</dd></div>
+<div><dt class='title-4'>ページ移動</dt><dd class='caption-5'>デッキの中を移動</dd></div>
+</dl>
+<p class="body-6"><strong>文字入力のパスワード</strong>は、Windowsの資格情報マネージャーだけに保存します。設定ファイルにもデッキの画面にも出ません。</p>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>キーの送り先は「押下時に前面のアプリ」か「指定exeが前面のときだけ」。後者なら、別のアプリに誤って入力しません。</p>
+</div>
+</details>
+</div>
+</section>
+<section class="group" id="g-media" data-group="media" aria-labelledby="gt-media"><h3 class="group-title title-1" id="gt-media">メディア・音量<span class="count caption-4">5</span></h3>
+<p class="pick body-6">PCの音は「音量ミキサー」、配信に乗る音は「配信ミキサー」。曲の操作は「レコードプレイヤー」、場所がなければ「メディア」。</p>
+<div class="cards"><details class="card" id="w-volume" data-shot="w-volume" data-label="音量ミキサー" data-alt="「音量ミキサー」の画面。">
+<summary><span class="card-en caption-3">MIXER</span><span class="card-ja title-2">音量ミキサー</span><span class="card-what body-6">PC全体の音量と、起動中のアプリごとの音量・ミュートを、指で上げ下げします。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-volume.webp" width="1226" height="924" loading="lazy" alt="「音量ミキサー」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+<li>フェーダーを上下に動かす</li>
+<li>下のボタンでミュート</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>左右のメーターは、いま鳴っている音の実測値です。配信に乗る音を変えたい時は「配信ミキサー」を使います。</p>
+</div>
+</details>
+<details class="card" id="w-media_player" data-shot="w-media_player" data-label="レコードプレイヤー" data-alt="「レコードプレイヤー」の画面。">
+<summary><span class="card-en caption-3">PLAYER</span><span class="card-ja title-2">レコードプレイヤー</span><span class="card-what body-6">Spotifyやブラウザで再生中の曲を、ジャケット・曲名・再生位置を見ながら操作します。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-media_player.webp" width="1226" height="924" loading="lazy" alt="「レコードプレイヤー」の画面。"><ol class="how-list body-6"><li>上の欄を押して、操作するアプリを選ぶ</li>
+<li>前の曲・再生・一時停止・次の曲を押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>ジャケットや位置は、再生アプリがWindowsに渡している時だけ出ます。</p>
+</div>
+</details>
+<details class="card" id="w-media" data-shot="w-media" data-label="メディア" data-alt="「メディア」の画面。">
+<summary><span class="card-en caption-3">MEDIA</span><span class="card-ja title-2">メディア</span><span class="card-what body-6">曲名と再生ボタンだけの小さな部品。プレイヤーを置く場所がない時に。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-media.webp" width="1226" height="924" loading="lazy" alt="「メディア」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+<li>上の欄で、操作するアプリを選ぶ</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>できる操作はレコードプレイヤーと同じです。</p>
+</div>
+</details>
+<details class="card" id="w-output_meter" data-shot="w-output_meter" data-label="出力ピークメーター" data-alt="「出力ピークメーター」の画面。">
+<summary><span class="card-en caption-3">OUTPUT</span><span class="card-ja title-2">出力ピークメーター</span><span class="card-what body-6">PCから出ている音を、音域ごとの棒で映します。「VIS」でビジュアライザーに切り替わります。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-output_meter.webp" width="1226" height="924" loading="lazy" alt="「出力ピークメーター」の画面。"><ol class="how-list body-6"><li>「連携 › 音・PC」で「音の帯域分析」をオンにして保存</li>
+<li>部品を置き、右上の「BARS / VIS」を選ぶ</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>分析は表示中だけ、メモリーの中で行います。録音も送信もしません。著作権保護された再生などでは、分析できないことがあります。</p>
+</div>
+</details>
+<details class="card" id="w-youtube" data-shot="w-youtube" data-label="YouTube映像" data-alt="「YouTube映像」の画面。">
+<summary><span class="card-en caption-3">YOUTUBE</span><span class="card-ja title-2">YouTube映像</span><span class="card-what body-6">好きな動画をデッキの中で流します。動画も再生リストも、デッキから足せます。</span><span class="tags"><span class="new caption-3">1.1.0 デッキで追加</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-youtube.webp" width="1226" height="924" loading="lazy" alt="「YouTube映像」の画面。"><ol class="how-list body-6"><li>ブラウザで動画か再生リストのURLをコピーする</li>
+<li>デッキの「＋ コピーした動画を追加」を押す</li>
+<li>サムネイルを押すと再生。外す時は「整理」</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>プレイヤーの中のおすすめ動画も、別の窓を開かずにデッキの中で流れます。足せるのは24件まで。ページを動かすと再生は止まります。</p>
+</div>
+</details>
+</div>
+</section>
+<section class="group" id="g-live" data-group="live" aria-labelledby="gt-live"><h3 class="group-title title-1" id="gt-live">配信<span class="count caption-4">5</span></h3>
+<p class="pick body-6">まず「配信コントロール」と「OBS状態・操作」。音量まで触るなら「配信ミキサー」、ミュートだけなら「音声入力のミュート」。</p>
+<div class="cards"><details class="card" id="w-stream_control" data-shot="w-stream_control" data-label="配信コントロール" data-alt="「配信コントロール」の画面。">
+<summary><span class="card-en caption-3">STREAM</span><span class="card-ja title-2">配信コントロール</span><span class="card-what body-6">ON AIRと経過時間を大きく出し、配信と録画を始めたり止めたりします。</span><span class="tags"><span class="need caption-4">連携: OBS</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-stream_control.webp" width="1226" height="924" loading="lazy" alt="「配信コントロール」の画面。"><ol class="how-list body-6"><li>OBSにつなぐ</li>
+<li>配信は長押しで開始・停止</li>
+<li>録画は1回押すだけ</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>配信のボタンだけ1.2秒の長押しです。触っただけでは始まりも止まりもしません。</p>
+<p><a class="go caption-1" href="#connect-obs">OBSのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-obs" data-shot="w-obs" data-label="OBS状態・操作" data-alt="「OBS状態・操作」の画面。">
+<summary><span class="card-en caption-3">OBS</span><span class="card-ja title-2">OBS状態・操作</span><span class="card-what body-6">いま映っているシーンを確かめて、押したシーンへ切り替えます。録画もここから。</span><span class="tags"><span class="need caption-4">連携: OBS</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-obs.webp" width="1226" height="924" loading="lazy" alt="「OBS状態・操作」の画面。"><ol class="how-list body-6"><li>OBSにつなぐ</li>
+<li>シーンの名前を押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>赤い枠が、いま映っているシーンです。シーンの名前はOBSのものがそのまま出ます。</p>
+<p><a class="go caption-1" href="#connect-obs">OBSのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-obs_mixer" data-shot="w-obs_mixer" data-label="配信ミキサー" data-alt="「配信ミキサー」の画面。">
+<summary><span class="card-en caption-3">OBS MIX</span><span class="card-ja title-2">配信ミキサー</span><span class="card-what body-6">OBSのマイクやデスクトップ音声を、1本ずつ上げ下げします。</span><span class="tags"><span class="new caption-3">1.1.0 新しい部品</span><span class="need caption-4">連携: OBS</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-obs_mixer.webp" width="1226" height="924" loading="lazy" alt="「配信ミキサー」の画面。"><ol class="how-list body-6"><li>OBSにつなぐ</li>
+<li>フェーダーで音量、下のボタンでミュート</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>変わるのはOBSの中の音量だけで、Windowsの音量はそのままです。音割れを防ぐため、0dBより上には上がりません。</p>
+<p><a class="go caption-1" href="#connect-obs">OBSのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-obs_inputs" data-shot="w-obs_inputs" data-label="音声入力のミュート" data-alt="「音声入力のミュート」の画面。">
+<summary><span class="card-en caption-3">INPUTS</span><span class="card-ja title-2">音声入力のミュート</span><span class="card-what body-6">マイクなどのミュートだけを、大きなボタンで切り替えます。</span><span class="tags"><span class="need caption-4">連携: OBS</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-obs_inputs.webp" width="1226" height="924" loading="lazy" alt="「音声入力のミュート」の画面。"><ol class="how-list body-6"><li>OBSにつなぐ</li>
+<li>音声の名前を押して、ONとMUTEを切り替える</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>音量も変えたい時は「配信ミキサー」を選んでください。</p>
+<p><a class="go caption-1" href="#connect-obs">OBSのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-stream_chat" data-shot="w-stream_chat" data-label="配信コメント" data-alt="「配信コメント」の画面。">
+<summary><span class="card-en caption-3">CHAT</span><span class="card-ja title-2">配信コメント</span><span class="card-what body-6">YouTubeとTwitchのコメントを、ひとつの欄に並べて読めます。</span><span class="tags"><span class="new caption-3">1.1.0 Twitchはログイン不要</span><span class="need caption-4">連携: YouTube / Twitch</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-stream_chat.webp" width="1226" height="924" loading="lazy" alt="「配信コメント」の画面。"><ol class="how-list body-6"><li>「連携」でチャンネルを登録する</li>
+<li>部品の「YouTube」「Twitch」を押してつなぐ</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>読むだけで、投稿はしません。残すのは最新の200件だけで、保存もしません。</p>
+<p><a class="go caption-1" href="#connect-youtube">YouTube / Twitchのつなぎ方を見る</a></p>
+</div>
+</details>
+</div>
+</section>
+<section class="group" id="g-talk" data-group="talk" aria-labelledby="gt-talk"><h3 class="group-title title-1" id="gt-talk">コミュニケーション<span class="count caption-4">2</span></h3>
+<div class="cards"><details class="card" id="w-discord_voice" data-shot="w-discord_voice" data-label="Discordボイス" data-alt="「Discordボイス」の画面。">
+<summary><span class="card-en caption-3">DISCORD</span><span class="card-ja title-2">Discordボイス</span><span class="card-what body-6">通話に誰がいて、誰が話しているかを表示。自分のミュートもここで切り替えます。</span><span class="tags"><span class="new caption-3">1.1.0 人ごとの音量・入退室</span><span class="need caption-4">連携: Discord</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-discord_voice.webp" width="1226" height="924" loading="lazy" alt="「Discordボイス」の画面。"><ol class="how-list body-6"><li>Discordにつなぐ</li>
+<li>名前を押すと、その人の音量を変えられる</li>
+<li>「チャンネル」で登録した通話に入る。抜ける時は長押し</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>人ごとの音量は、自分のPCでの聞こえ方だけが変わります。CTRL/02を閉じると、ミュートなどがDiscordの元の状態に戻ることがあります。</p>
+<p><a class="go caption-1" href="#connect-discord">Discordのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-discord_messages" data-shot="w-discord_messages" data-label="Discordメッセージ" data-alt="「Discordメッセージ」の画面。">
+<summary><span class="card-en caption-3">MESSAGES</span><span class="card-ja title-2">Discordメッセージ</span><span class="card-what body-6">いまいる通話のテキストと、登録したテキストチャンネルを読めます。</span><span class="tags"><span class="new caption-3">1.1.0 新しい部品</span><span class="need caption-4">連携: Discord</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-discord_messages.webp" width="1226" height="924" loading="lazy" alt="「Discordメッセージ」の画面。"><ol class="how-list body-6"><li>Discordにつなぐ</li>
+<li>「連携 › Discord」で読みたいチャンネルを登録する（5件まで）</li>
+<li>部品の上のタブで切り替える</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>読むだけで、返信はできません。デッキを配信に映すと、メッセージも映ります。</p>
+<p><a class="go caption-1" href="#connect-discord">Discordのつなぎ方を見る</a></p>
+</div>
+</details>
+</div>
+</section>
+<section class="group" id="g-time" data-group="time" aria-labelledby="gt-time"><h3 class="group-title title-1" id="gt-time">日時・PC情報<span class="count caption-4">7</span></h3>
+<div class="cards"><details class="card" id="w-clock" data-shot="w-clock" data-label="時計" data-alt="「時計」の画面。">
+<summary><span class="card-en caption-3">CLOCK</span><span class="card-ja title-2">時計</span><span class="card-what body-6">日付と時刻だけの、いちばん小さな時計です。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-clock.webp" width="1226" height="924" loading="lazy" alt="「時計」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>カレンダーも見たい時は「時計・カレンダー」を選びます。</p>
+</div>
+</details>
+<details class="card" id="w-calendar" data-shot="w-calendar" data-label="時計・カレンダー" data-alt="「時計・カレンダー」の画面。">
+<summary><span class="card-en caption-3">CALENDAR</span><span class="card-ja title-2">時計・カレンダー</span><span class="card-what body-6">時刻と今月のカレンダーを、ひとつの枠に。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-calendar.webp" width="1226" height="924" loading="lazy" alt="「時計・カレンダー」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>予定は出ません。予定も見たい時は「予定表」を並べてください。</p>
+</div>
+</details>
+<details class="card" id="w-schedule" data-shot="w-schedule" data-label="予定表" data-alt="「予定表」の画面。">
+<summary><span class="card-en caption-3">SCHEDULE</span><span class="card-ja title-2">予定表</span><span class="card-what body-6">次の予定までの残り時間と、14日先までの予定を表示します。</span><span class="tags"><span class="need caption-4">連携: カレンダー</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-schedule.webp" width="1226" height="924" loading="lazy" alt="「予定表」の画面。"><ol class="how-list body-6"><li>「連携 › 予定表」でカレンダーを足す（5件まで）</li>
+<li>部品を置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>Google・Outlook・iCloudに対応。読むだけで、予定は変えません。15分ごとに読み直します。</p>
+<p><a class="go caption-1" href="#connect-schedule">カレンダーのつなぎ方を見る</a></p>
+</div>
+</details>
+<details class="card" id="w-timer" data-shot="w-timer" data-label="タイマー" data-alt="「タイマー」の画面。">
+<summary><span class="card-en caption-3">TIMER</span><span class="card-ja title-2">タイマー</span><span class="card-what body-6">カウントダウンのタイマーです。休憩や作業の区切りに。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-timer.webp" width="1226" height="924" loading="lazy" alt="「タイマー」の画面。"><ol class="how-list body-6"><li>部品を選び、「タイマー秒数」に時間を入れる</li>
+<li>デッキで開始・一時停止・リセット</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>25分なら1500と入れます。</p>
+</div>
+</details>
+<details class="card" id="w-system" data-shot="w-system" data-label="PC状態" data-alt="「PC状態」の画面。">
+<summary><span class="card-en caption-3">SYSTEM</span><span class="card-ja title-2">PC状態</span><span class="card-what body-6">CPUとメモリーの使用率を、直近120秒のグラフで見られます。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-system.webp" width="1226" height="924" loading="lazy" alt="「PC状態」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>GPUの使用率と温度は表示しません。</p>
+</div>
+</details>
+<details class="card" id="w-battery" data-shot="w-battery" data-label="周辺機器の電池" data-alt="「周辺機器の電池」の画面。">
+<summary><span class="card-en caption-3">BATTERY</span><span class="card-ja title-2">周辺機器の電池</span><span class="card-what body-6">Bluetooth機器とゲームコントローラーの電池残量を並べます。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-battery.webp" width="1226" height="924" loading="lazy" alt="「周辺機器の電池」の画面。"><ol class="how-list body-6"><li>「パネルを追加」から置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>Windowsに残量を伝えている機器だけが出ます。付属のUSBドングルでつなぐ機器は、残量が見えないため出ません。</p>
+</div>
+</details>
+<details class="card" id="w-ai_usage" data-shot="w-ai_usage" data-label="AIの利用量" data-alt="「AIの利用量」の画面。">
+<summary><span class="card-en caption-3">AI</span><span class="card-ja title-2">AIの利用量</span><span class="card-what body-6">ChatGPTのCodexとClaude Codeの、5時間と1週間の残りを表示します。</span><span class="tags"><span class="new caption-3">1.1.0 新しい部品</span></span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-ai_usage.webp" width="1226" height="924" loading="lazy" alt="「AIの利用量」の画面。"><ol class="how-list body-6"><li>Codexを一度使う</li>
+<li>部品を置く</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>このPCに残った記録を読むだけで、通信はしません。値は最後に使った時のものです。Claude Codeの表示には別の準備が必要です（Windowsでの手順は※確認中です）。</p>
+</div>
+</details>
+</div>
+</section>
+<section class="group" id="g-ff14" data-group="ff14" aria-labelledby="gt-ff14"><h3 class="group-title title-1" id="gt-ff14">FF14<span class="count caption-4">3</span></h3>
+<div class="cards"><details class="card" id="w-eorzea_clock" data-shot="w-eorzea_clock" data-label="エオルゼア時計" data-alt="「エオルゼア時計」の画面。">
+<summary><span class="card-en caption-3">EORZEA</span><span class="card-ja title-2">エオルゼア時計</span><span class="card-what body-6">エオルゼア時間と昼夜、登録した時刻までの残り時間を表示します。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-eorzea_clock.webp" width="1226" height="924" loading="lazy" alt="「エオルゼア時計」の画面。"><ol class="how-list body-6"><li>部品を選び、「ET時刻の目印」に採集などの時刻を足す（8件まで）</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>PCの時計から計算しています。ゲームの情報は読みません。</p>
+</div>
+</details>
+<details class="card" id="w-ff14_reset" data-shot="w-ff14_reset" data-label="リセット・ボード" data-alt="「リセット・ボード」の画面。">
+<summary><span class="card-en caption-3">RESET</span><span class="card-ja title-2">リセット・ボード</span><span class="card-what body-6">デイリーやウィークリーのリセットまでの残り時間と、やることのチェックリストです。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-ff14_reset.webp" width="1226" height="924" loading="lazy" alt="「リセット・ボード」の画面。"><ol class="how-list body-6"><li>終わった項目を押してチェック</li>
+<li>項目は編集画面で変えられる（12件まで）</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>チェックは、デイリーが毎日0:00、ウィークリーが火曜17:00に自動で外れます。</p>
+</div>
+</details>
+<details class="card" id="w-ff14_photos" data-shot="w-ff14_photos" data-label="フォトフレーム" data-alt="「フォトフレーム」の画面。">
+<summary><span class="card-en caption-3">PHOTO</span><span class="card-ja title-2">フォトフレーム</span><span class="card-what body-6">フォルダーの写真を、枠いっぱいにゆっくり切り替えながら飾ります。</span></summary>
+<div class="card-body"><img class="inline-shot" src="../assets/img/guide/w-ff14_photos.webp" width="1226" height="924" loading="lazy" alt="「フォトフレーム」の画面。"><ol class="how-list body-6"><li>部品を選び、写真のフォルダーを決める</li>
+<li>ハートでお気に入り、中央のボタンで一時停止</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>FF14のスクリーンショット向けですが、好きな写真のフォルダーでも使えます。</p>
+</div>
+</details>
+</div>
+</section>
+</section>
+<section class="panel panel-ink2 chapter" id="customize" data-chapter="customize" data-shot="page-Keys" data-label="操作ボタン" data-alt="操作ボタンの画面。" aria-labelledby="customize-t"><p class="section-ja title-4">04　自分用にする</p>
+<h2 class="section-en" id="customize-t" lang="en">CUSTOMIZE</h2>
+<p class="lead body-3">使うアプリや、部屋の明るさに合わせて。</p>
+<article class="topic" id="profiles"><h3 class="title-1">アプリごとに並びを替える</h3>
+<p class="body-3">ページのまとまりを「プロファイル」と呼びます。制作用・ゲーム用・配信用と、いくつでも分けておけます。前面のアプリに合わせて自動で切り替えることもできます。</p>
+<ol class="how-list body-6"><li>「配置」の「＋」でプロファイルを作る</li>
+<li>右の「プロファイル」で「＋ ルールを追加」を押す</li>
+<li>アプリのEXE名（例: Photoshop.exe）を入れて保存する</li>
+</ol>
+<dl class="defs body-6"><div><dt class="title-3">AUTO</dt><dd>前面のアプリに合わせて切り替える。登録のないアプリではHOMEに戻る</dd></div>
+<div><dt class="title-3">LOCKED</dt><dd>選んだプロファイルに固定する</dd></div>
+</dl>
+</article>
+<article class="topic" id="theme" data-shot="e-appearance" data-label="編集画面「外観」" data-alt="編集画面「外観」。HUDとSoftを選ぶ。"><h3 class="title-1">見た目を選ぶ</h3>
+<div class="segmented" role="group" aria-label="テーマ"><button type="button" class="button-sm" data-theme="hud" aria-pressed="true">HUD</button><button type="button" class="button-sm" data-theme="soft" aria-pressed="false">Soft</button></div>
+<div class="theme-stage"><img class="theme-img is-shown" data-theme-img="hud" src="../assets/img/crop-player.webp" width="1260" height="950" loading="lazy" alt="HUDのプレイヤー。黒とシアン。"><img class="theme-img" data-theme-img="soft" src="../assets/img/crop-player-soft.webp" width="1260" height="950" loading="lazy" alt="Softのプレイヤー。白く柔らかい凹凸。"></div>
+<p class="body-3">「外観」で、暗い部屋に映えるHUDか、白いデスクになじむSoftを選びます。背景はプロファイルごとに変えられます。</p>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>背景の画像と透明度を使えるのはHUDだけです。Softは単色の背景になります。</p>
+</article>
+<article class="topic" id="icons" data-shot="page-Keys" data-label="内蔵アイコン" data-alt="内蔵アイコンの画面。"><h3 class="title-1">ボタンの顔を決める<span class="new caption-3">NEW 1.1.0</span></h3>
+<img class="inline-shot" src="../assets/img/guide/page-Keys.webp" width="1920" height="540" loading="lazy" alt="内蔵アイコンの画面。"><p class="body-3">アイコンは101種類を内蔵。Adobeの各ツールは「Ps」のような略字、FigmaやDiscordなどは1色のロゴで入っています。</p>
+<ol class="how-list body-6"><li>ボタンを選び、「内蔵アイコンから選ぶ」を押す</li>
+<li>名前で探して選ぶ。自分のPNG・SVGも取り込める</li>
+<li>「見た目」で名前の色と大きさ、背景の濃さを決める</li>
+</ol>
+</article>
+<article class="topic" id="backup"><h3 class="title-1">設定と、窓の配置をしまう</h3>
+<dl class="defs body-6"><div><dt class="title-3">移行</dt><dd>設定をまるごと書き出して、別のPCで取り込めます。パスワードやAPIキーは入らないので、入れ直してください。</dd></div>
+<div><dt class="title-3">作業環境</dt><dd>開いている窓の配置を覚えて、ボタンひとつで戻せます。</dd></div>
+</dl>
+</article>
+</section>
+<section class="panel panel-ink chapter" id="connect" data-chapter="connect" data-shot="e-connect" data-label="編集画面「連携」" data-alt="編集画面「連携」の画面。" aria-labelledby="connect-t"><p class="section-ja title-4">05　つなぐ</p>
+<h2 class="section-en" id="connect-t" lang="en">CONNECT</h2>
+<p class="lead body-3">使うものだけ、つなげば大丈夫。設定はすべて、編集画面の「連携」にあります。</p>
+<article class="topic" id="connect-obs" data-shot="e-connect-obs" data-label="連携 › OBS" data-alt="連携 › OBSの画面。"><h3 class="title-1">OBS</h3>
+<img class="inline-shot" src="../assets/img/guide/e-connect-obs.webp" width="1280" height="960" loading="lazy" alt="連携 › OBSの画面。"><ol class="how-list body-6"><li>OBSの「ツール」→「WebSocketサーバー設定」で「WebSocketサーバーを有効にする」をオンにし、「接続情報を表示」を開く</li>
+<li>「連携 › OBS」で「ローカルOBS連携を設定する」をオンにし、同じポートを入れて保存する</li>
+<li>パスワードを入れて「OBSへ接続して確認」を押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>つながらない時は、OBSが起動しているか、ポートとパスワードが同じかを確かめてください。</p>
+</article>
+<article class="topic" id="connect-youtube" data-shot="e-connect-youtube" data-label="連携 › YouTube" data-alt="連携 › YouTubeの画面。"><h3 class="title-1">YouTubeのコメント</h3>
+<img class="inline-shot" src="../assets/img/guide/e-connect-youtube.webp" width="1280" height="960" loading="lazy" alt="連携 › YouTubeの画面。"><p class="body-3">はじめに一度だけ、Googleの無料のAPIキーを作ります。約5分です。</p>
+<ol class="how-list body-6"><li>「連携 › YouTube」のボタンを上から順に押し、開いたページでキーを作る</li>
+<li>できたキーを貼って「APIキーを保存」</li>
+<li>チャンネル（@ハンドル）を入れて保存する</li>
+<li>デッキの「配信コメント」でYouTubeを押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>無料で読めるのは1日に約3時間分が目安です。超えても料金はかからず、その日は読めなくなるだけです。</p>
+</article>
+<article class="topic" id="connect-twitch" data-shot="e-connect-twitch" data-label="連携 › Twitch" data-alt="連携 › Twitchの画面。"><h3 class="title-1">Twitchのコメント<span class="new caption-3">1.1.0 かんたんに</span></h3>
+<img class="inline-shot" src="../assets/img/guide/e-connect-twitch.webp" width="1280" height="960" loading="lazy" alt="連携 › Twitchの画面。"><ol class="how-list body-6"><li>「連携 › Twitch」にチャンネル名（twitch.tv/ の後ろ）を入れて保存する</li>
+<li>デッキの「配信コメント」でTwitchを押す</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>ログインもアプリの登録も要りません。</p>
+</article>
+<article class="topic" id="connect-discord" data-shot="e-connect-discord" data-label="連携 › Discord" data-alt="連携 › Discordの画面。"><h3 class="title-1">Discord</h3>
+<img class="inline-shot" src="../assets/img/guide/e-connect-discord.webp" width="1280" height="960" loading="lazy" alt="連携 › Discordの画面。"><p class="body-3">Discordの開発者ページで、自分用のアプリをひとつ作ります。</p>
+<ol class="how-list body-6"><li><a href="https://discord.com/developers/applications">Discordの開発者ページ</a>で「New Application」を押す</li>
+<li>「OAuth2」の「Redirects」に <code>http://localhost</code> を足して保存する</li>
+<li>Client IDを「連携 › Discord」に貼って保存する</li>
+<li>「Reset Secret」で出たClient Secretも保存する</li>
+<li>Discordを起動したまま「Discordで許可」を押し、Discord側で「承認」する</li>
+</ol>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>1.0で許可した人は、「Discordで許可」をもう一度押してください。許可が通らない時は、Discordのキー設定にショートカットを登録し、「操作ボタン」で押す方法があります。</p>
+</article>
+<article class="topic" id="connect-schedule" data-shot="e-connect-schedule" data-label="連携 › 予定表" data-alt="連携 › 予定表の画面。"><h3 class="title-1">カレンダー</h3>
+<img class="inline-shot" src="../assets/img/guide/e-connect-schedule.webp" width="1280" height="960" loading="lazy" alt="連携 › 予定表の画面。"><ol class="how-list body-6"><li>カレンダーのiCalアドレスをコピーする</li>
+<li>「連携 › 予定表」で「＋ カレンダーを追加」を押す</li>
+<li>名前と色を決め、アドレスを貼って保存する</li>
+</ol>
+<dl class="defs body-6"><div><dt class="title-3">Google</dt><dd>設定の「iCal形式の非公開URL」</dd></div>
+<div><dt class="title-3">Outlook</dt><dd>「カレンダーを公開」のICS</dd></div>
+<div><dt class="title-3">iCloud</dt><dd>「公開カレンダー」のアドレス</dd></div>
+</dl>
+<p class="note body-6"><span class="note-label caption-3">MEMO</span>このアドレスを知っている人は予定を読めます。人に見せないでください。</p>
+</article>
+</section>
+<section class="panel panel-ink2 chapter" id="help" data-chapter="help" data-shot="page-Sound" data-label="デッキ" data-alt="デッキの画面。" aria-labelledby="help-t"><p class="section-ja title-4">06　安心と、困った時</p>
+<h2 class="section-en" id="help-t" lang="en">HELP</h2>
+<p class="lead body-3">CTRL/02がすること、しないこと。</p>
+<ul class="trust-list" role="list">
+<li><span class="icon icon-lg i-shield-check" aria-hidden="true"></span><h3 class="title-3">ゲームの中は、のぞきません</h3>
+<p class="body-6">メモリーも通信も読みません。押した時に、決めたキーを送るだけ。使ってよい範囲は、ゲームの規約に従ってください。</p>
+</li>
+<li><span class="icon icon-lg i-wifi-slash" aria-hidden="true"></span><h3 class="title-3">通信するのは、使う機能だけ</h3>
+<p class="body-6">YouTube・Twitch・Discord・カレンダーの連携と、「YouTube映像」の部品。これらを使う時だけ、決まった宛先につなぎます。利用状況は送りません。</p>
+</li>
+<li><span class="icon icon-lg i-lock-key" aria-hidden="true"></span><h3 class="title-3">大事な値は、Windowsの中に</h3>
+<p class="body-6">パスワード・APIキー・カレンダーのアドレスは、Windowsの資格情報マネージャーに保存します。設定の書き出しにも入りません。</p>
+</li>
+</ul>
+<h3 class="title-1 faq-head" id="trouble">困った時</h3>
+<div class="faq-list"><details><summary class="title-3">デッキが出ません</summary><p class="body-6">「表示」でサブモニターを選んで保存したかを確かめてください。Windowsの表示設定は「表示画面を拡張する」にします。</p>
+</details>
+<details><summary class="title-3">タッチすると、メインのモニターが反応します</summary><p class="body-6">Windowsの「タブレットPC設定」→「セットアップ」で、タッチする画面をサブモニターに合わせます。</p>
+</details>
+<details><summary class="title-3">ゲームにキーが届きません</summary><p class="body-6">管理者として動くゲームには、CTRL/02も管理者として起動すると届きます。スタートメニューの「CTRL02」を右クリックし、「管理者として実行」を選んでください。</p>
+</details>
+<details><summary class="title-3">PCを起動したら、自動で出したい</summary><p class="body-6">「連携 › 起動」でオンにします。管理者として自動起動したい時は「すべてのユーザー」で入れ、スタートメニューの「管理者で自動起動を登録」を使います。</p>
+</details>
+<details><summary class="title-3">編集画面が見つかりません</summary><p class="body-6">画面右下のトレイにあるアイコンから開けます。デッキの右下の歯車でも開きます。</p>
+</details>
+<details><summary class="title-3">音の棒が動きません</summary><p class="body-6">「連携 › 音・PC」の「音の帯域分析」がオンかを確かめてください。はじめはオフです。</p>
+</details>
+<details><summary class="title-3">前の版に戻せますか？</summary><p class="body-6">新しい版で保存した設定は、古い版で読めないことがあります。更新の前に、設定のフォルダー（%APPDATA%\com.irodorigraph.ctrl02）をコピーしておくと安心です。</p>
+</details>
+</div>
+<p class="faq-more"><a class="go caption-1" href="https://github.com/irodori-graph/ctrl02/issues">解決しない時は、GitHubで知らせる</a></p>
+</section>
+<section class="panel panel-cyan final" aria-labelledby="final-title"><p class="section-ja title-4">さあ、並べてみよう</p>
+<h2 class="section-en" id="final-title" lang="en">YOUR DECK</h2>
+<a class="cta-button cta-dark button-md" href="https://github.com/irodori-graph/ctrl02/releases/download/v1.1.0/CTRL02-1.1.0-setup-x64.exe"><span class="icon i-download-simple" aria-hidden="true"></span>Windows版をダウンロード</a>
+<p class="text-links caption-4"><a href="../index.html">CTRL/02の紹介</a><a href="https://github.com/irodori-graph/ctrl02/blob/main/INSTALL_GUIDE.md">導入ガイド</a><a href="https://github.com/irodori-graph/ctrl02/blob/main/LICENSE.md">利用条件</a></p>
+</section>
+<footer class="panel panel-ink footer"><p class="caption-5 footer-note">画面は見本のデータで撮影しています。曲名・人名・コメントは架空です。製品名・ロゴは各社の商標です。<br>このサイトは、アクセス解析とCookieを使いません。</p>
+</footer>
+</main>
+<aside class="side-rail"><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><span></span><span></span><span></span></button><p class="rail-text caption-5">© 2026 CTRL/02</p>
+</aside>
+</div>
+<nav class="menu" id="menu" aria-label="メニュー" hidden><ul role="list"><li><a href="#start"><span class="menu-en">START</span><span class="caption-1">はじめる</span></a></li>
+<li><a href="#basics"><span class="menu-en">BASICS</span><span class="caption-1">基本の操作</span></a></li>
+<li><a href="#widgets"><span class="menu-en">WIDGETS</span><span class="caption-1">部品の一覧</span></a></li>
+<li><a href="#customize"><span class="menu-en">CUSTOMIZE</span><span class="caption-1">自分用にする</span></a></li>
+<li><a href="#connect"><span class="menu-en">CONNECT</span><span class="caption-1">つなぐ</span></a></li>
+<li><a href="#help"><span class="menu-en">HELP</span><span class="caption-1">安心と、困った時</span></a></li>
+<li><a href="../index.html"><span class="menu-en">ABOUT</span><span class="caption-1">CTRL/02の紹介</span></a></li>
+</ul>
+</nav>
+</body>
+</html>

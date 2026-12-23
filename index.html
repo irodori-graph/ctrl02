@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTRL/02 ｜ フォーカスは、渡さない。サブモニターのタッチ操作デッキ（Windows・無料）</title>
+  <meta name="description" content="CTRL/02は、Windowsのタッチ対応サブモニターを横長の操作デッキに変える無料アプリ。押しても、ゲームや作業中のアプリは前面のまま。音量も、再生も、配信も、指先で。">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://irodori-graph.github.io/ctrl02/">
+  <meta property="og:url" content="https://irodori-graph.github.io/ctrl02/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CTRL/02 ｜ フォーカスは、渡さない。">
+  <meta property="og:description" content="サブモニターを、指で触れる操作デッキに。押しても、ゲームは前面のまま。Windows用・無料。">
+  <meta property="og:image" content="https://irodori-graph.github.io/ctrl02/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link button-sm" href="#main">本文へ移動</a>
+
+  <div class="layout">
+    <!-- 左: 動かないブランドの面 -->
+    <header class="brand-pane" id="top">
+      <span class="brand-ghost" aria-hidden="true">02</span>
+      <div class="brand-inner">
+        <figure class="brand-shot">
+          <img src="assets/img/deck-audio-hud-1920.webp" width="1920" height="540" alt="CTRL/02のデッキの画面。音量ミキサー、プレイヤー、スペクトラムが横長に並んでいる。" fetchpriority="high">
+        </figure>
+        <p class="brand-lead title-3">サブモニターのための、タッチ操作デッキ</p>
+        <h1 class="brand-title">CTRL/02</h1>
+        <p class="brand-en caption-4">Touch the second screen. Keep the first in focus.</p>
+        <div class="brand-cta">
+          <span class="sticker" aria-hidden="true"><small>for Windows</small>FREE</span>
+          <a class="cta-button button-md" href="https://github.com/irodori-graph/ctrl02/releases/download/v1.1.0/CTRL02-1.1.0-setup-x64.exe">
+            <span class="icon i-download-simple" aria-hidden="true"></span>
+            無料でダウンロード
+          </a>
+        </div>
+        <p class="brand-facts caption-5">Windows 10 / 11（64bit）・アカウント不要・約7MB</p>
+        <p class="text-links caption-4"><a href="guide/">機能ガイド</a><a href="https://github.com/irodori-graph/ctrl02/releases/latest">リリースノート</a><a href="https://github.com/irodori-graph/ctrl02/blob/main/INSTALL_GUIDE.md">導入ガイド</a><a href="https://github.com/irodori-graph/ctrl02">GitHub</a></p>
+      </div>
+      <ul class="brand-links caption-5" role="list">
+        <li><a href="https://github.com/irodori-graph/ctrl02/blob/main/LICENSE.md">利用条件</a></li>
+        <li><a href="https://github.com/irodori-graph/ctrl02/blob/main/THIRD_PARTY_NOTICES.md">ライセンス</a></li>
+        <li><a href="https://github.com/irodori-graph/ctrl02/issues">不具合の報告</a></li>
+      </ul>
+    </header>
+
+    <!-- 中央: スクロールする本文の列 -->
+    <main class="column" id="main">
+
+      <!-- ヒーロー -->
+      <section class="panel panel-ink hero" aria-labelledby="hero-title">
+        <h2 class="hero-title" id="hero-title" lang="en">
+          <span class="dotted">KEEP</span>
+          <span class="dotted">YOUR</span>
+          <span class="dotted">FOCUS</span>
+        </h2>
+        <p class="hero-ja title-1">フォーカスは、渡さない。</p>
+        <p class="hero-sub body-3">押しても、ゲームは前面のまま。<br>横長のサブモニターを、<br>指で触れる操作デッキに。</p>
+        <div class="pan" tabindex="0" aria-label="デッキの画面。横にスクロールできます。">
+          <img src="assets/img/deck-stream-hud-1920.webp" width="1920" height="540" loading="lazy" alt="配信のページ。ON AIRと経過時間、OBSのシーン、音声入力のミュート、YouTubeとTwitchのコメント。">
+        </div>
+        <p class="pan-hint caption-5"><span class="icon i-arrows-left-right" aria-hidden="true"></span>Swipe to see the whole deck</p>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="panel panel-cyan about curve-top" aria-labelledby="about-title">
+        <p class="section-ja title-4">CTRL/02ってなに？</p>
+        <h2 class="section-en" id="about-title">ABOUT</h2>
+        <p class="body-3">CTRL/02は、Windowsのタッチ対応サブモニターを、横長の操作デッキに変える無料アプリです。</p>
+        <p class="body-3">音量も、再生も、配信も、ショートカットも。メインの画面から目を離さずに、指先ひとつで。</p>
+        <figure class="tilt tilt-left">
+          <img src="assets/img/photo-touch-960.webp" srcset="assets/img/photo-touch-960.webp 960w, assets/img/photo-touch.webp 1536w" sizes="(max-width: 560px) 90vw, 400px" width="1536" height="864" loading="lazy" alt="横長のタッチモニターに映るフェーダーに、指先で触れている。">
+        </figure>
+        <p class="photo-note caption-5">写真はイメージです。</p>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="panel panel-ink features curve-top" id="features" aria-labelledby="features-title">
+        <p class="section-ja title-4">できること</p>
+        <h2 class="section-en" id="features-title">FEATURES</h2>
+
+        <div class="cards">
+          <details class="card" open>
+            <summary>
+              <span class="card-en caption-3">NO FOCUS STEAL</span>
+              <span class="card-ja title-2">押しても、前面はそのまま</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">普通のアプリは、触れた瞬間に前へ出て、ゲームの入力を止めてしまう。CTRL/02はフォーカスを受け取らない作り。遊ぶ手を止めずに、キーも音量も操作できます。</p>
+              <div class="focus-demo" aria-label="フォーカスの動きの図">
+                <div class="demo-main">
+                  <div class="demo-titlebar">
+                    <span class="caption-4">Game</span>
+                    <span class="demo-focus caption-3"><i aria-hidden="true"></i>FOCUSED</span>
+                  </div>
+                  <div class="demo-scene" aria-hidden="true">
+                    <span class="demo-crosshair"></span>
+                    <span class="demo-map"></span>
+                    <span class="demo-bars"><i></i><i></i></span>
+                  </div>
+                  <p class="demo-toast caption-1" role="status" aria-live="polite"></p>
+                </div>
+                <div class="demo-deck" role="group" aria-label="デッキのボタン（押して試せます）">
+                  <button type="button" class="demo-key title-5" data-toast="マイクをミュート">MUTE</button>
+                  <button type="button" class="demo-key title-5" data-toast="次の曲へ">NEXT</button>
+                  <button type="button" class="demo-key title-5" data-toast="シーンBへ">SCENE</button>
+                  <button type="button" class="demo-key title-5" data-toast="スクリーンショット">SHOT</button>
+                </div>
+                <p class="caption-5 demo-hint">ボタンを押しても、FOCUSEDはGameに残ります。</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="card">
+            <summary>
+              <span class="card-en caption-3">PER-APP MIXER</span>
+              <span class="card-ja title-2">アプリごとの音量</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">ゲームは少し下げて、通話ははっきり。マスターとは別に、起動中のアプリの音量とミュートを指でそろえます。</p>
+              <img src="assets/img/crop-mixer.webp" width="1260" height="950" loading="lazy" alt="アプリごとの音量ミキサー。">
+            </div>
+          </details>
+
+          <details class="card">
+            <summary>
+              <span class="card-en caption-3">SOUND, VISUALIZED</span>
+              <span class="card-ja title-2">再生と、音の計器</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">Spotifyやブラウザの再生を、曲名を見ながら送る。いま鳴っている音は、スペクトラムとビジュアライザーで。描くのは実際に測った値だけです。</p>
+              <img src="assets/img/crop-visualizer.webp" width="1260" height="950" loading="lazy" alt="出力音のビジュアライザー。">
+            </div>
+          </details>
+
+          <details class="card">
+            <summary>
+              <span class="card-en caption-3">LIVE CONTROL</span>
+              <span class="card-ja title-2">配信の手元を、1枚に</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">OBSの配信開始とシーン切替、マイクのミュート。YouTubeとTwitchのコメントも同じ画面に。配信の開始と停止は、押し間違えないよう長押しです。</p>
+              <img src="assets/img/crop-chat.webp" width="1260" height="950" loading="lazy" alt="YouTubeとTwitchのコメントが並ぶ配信コメントの部品。">
+            </div>
+          </details>
+
+          <details class="card">
+            <summary>
+              <span class="card-en caption-3">AUTO PROFILE</span>
+              <span class="card-ja title-2">アプリに合わせて、切り替わる</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">前面のアプリが変わると、デッキもそのアプリ用の並びへ。下のアプリを選んで試せます。</p>
+              <div class="auto-demo">
+                <ul class="auto-apps" role="list">
+                  <li><button type="button" class="auto-app" data-profile="DESIGN" aria-pressed="true"><span class="title-4">Photoshop.exe</span><span class="caption-5">DESIGN</span></button></li>
+                  <li><button type="button" class="auto-app" data-profile="GAME" aria-pressed="false"><span class="title-4">game.exe</span><span class="caption-5">GAME</span></button></li>
+                  <li><button type="button" class="auto-app" data-profile="STREAM" aria-pressed="false"><span class="title-4">obs64.exe</span><span class="caption-5">STREAM</span></button></li>
+                </ul>
+                <div class="auto-result">
+                  <span class="caption-4">DECK PROFILE</span>
+                  <output class="auto-profile" aria-live="polite">DESIGN</output>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="card">
+            <summary>
+              <span class="card-en caption-3">TWO MOODS</span>
+              <span class="card-ja title-2">夜のHUD、昼のSoft</span>
+            </summary>
+            <div class="card-body">
+              <p class="body-6">暗い部屋に映えるHUDと、白いデスクになじむSoft。プロファイルごとに着せ替えられます。</p>
+              <div class="segmented" role="group" aria-label="テーマ">
+                <button type="button" class="button-sm" data-theme="hud" aria-pressed="true">HUD</button>
+                <button type="button" class="button-sm" data-theme="soft" aria-pressed="false">Soft</button>
+              </div>
+              <div class="theme-stage">
+                <img class="theme-img is-shown" data-theme-img="hud" src="assets/img/crop-player.webp" width="1260" height="950" loading="lazy" alt="HUDのテーマのプレイヤー。">
+                <img class="theme-img" data-theme-img="soft" src="assets/img/crop-player-soft.webp" width="1260" height="950" loading="lazy" alt="Softのテーマのプレイヤー。">
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 大きな言葉 -->
+      <section class="panel panel-ink tagline" aria-label="CTRL/02の考え方">
+        <img class="tagline-photo" src="assets/img/photo-play-960.webp" srcset="assets/img/photo-play-960.webp 960w, assets/img/photo-play.webp 1536w" sizes="(max-width: 560px) 100vw, 460px" width="1536" height="864" loading="lazy" alt="">
+        <p class="tagline-text" data-tagline>主役の画面は、そのままに。手元の操作は、指先で。</p>
+        <p class="tagline-en caption-3">EYES ON THE GAME. HANDS ON THE DECK.</p>
+      </section>
+
+      <!-- USE CASES -->
+      <section class="panel panel-cyan uses curve-top" aria-labelledby="uses-title">
+        <p class="section-ja title-4">こんな手元に</p>
+        <h2 class="section-en" id="uses-title">USE CASES</h2>
+        <article class="use">
+          <figure class="tilt tilt-right"><img src="assets/img/photo-play-960.webp" srcset="assets/img/photo-play-960.webp 960w, assets/img/photo-play.webp 1536w" sizes="(max-width: 560px) 90vw, 400px" width="1536" height="864" loading="lazy" alt="夜のデスク。メインモニターの下の横長のデッキで、指で音量を下げている。"></figure>
+          <p class="use-en caption-3">FOR PLAY</p>
+          <h3 class="title-1">ゲームの手を、止めない</h3>
+          <p class="body-6">ボイスチャットの音量、BGMの曲送り、スクリーンショット。ウィンドウを切り替えずに、その場で。</p>
+        </article>
+        <article class="use">
+          <figure class="tilt tilt-left"><img src="assets/img/photo-stream-960.webp" srcset="assets/img/photo-stream-960.webp 960w, assets/img/photo-stream.webp 1536w" sizes="(max-width: 560px) 90vw, 400px" width="1536" height="864" loading="lazy" alt="配信中の部屋。マイクとON AIRのランプの横で、デッキのボタンを押している。"></figure>
+          <p class="use-en caption-3">FOR STREAM</p>
+          <h3 class="title-1">配信を、手元で回す</h3>
+          <p class="body-6">ON AIRの経過時間、シーン、ミュート、コメント。OBSを開かずに、配信の状態がひと目でわかります。</p>
+        </article>
+        <article class="use">
+          <figure class="tilt tilt-right"><img src="assets/img/crop-home.webp" width="1260" height="950" loading="lazy" alt="ショートカットのボタンが並ぶページ。"></figure>
+          <p class="use-en caption-3">FOR MAKE</p>
+          <h3 class="title-1">制作のショートカットを、指で</h3>
+          <p class="body-6">デザインツールを前に出すと、デッキも制作用の並びに。よく使うキーを大きなボタンにしておけます。</p>
+        </article>
+        <p class="photo-note caption-5">写真はイメージです。</p>
+      </section>
+
+      <!-- HOW TO START -->
+      <section class="panel panel-ink how curve-top" id="how" aria-labelledby="how-title">
+        <p class="section-ja title-4">はじめかた</p>
+        <h2 class="section-en" id="how-title">HOW TO START</h2>
+        <ol class="steps" role="list">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3 class="title-2">入れる</h3>
+              <p class="body-6">インストーラーを開くだけ。「自分だけ」なら管理者の権限も要りません。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3 class="title-2">置く</h3>
+              <p class="body-6">デッキを出すサブモニターを選んで保存。最初から見本のページが入っています。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3 class="title-2">並べる</h3>
+              <p class="body-6">音量、再生、ショートカット、配信。使う部品を、使う大きさで。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- LOCAL FIRST -->
+      <section class="panel panel-ink2 trust" aria-labelledby="trust-title">
+        <p class="section-ja title-4">あなたのPCの中だけで</p>
+        <h2 class="section-en" id="trust-title">LOCAL FIRST</h2>
+        <ul class="trust-list" role="list">
+          <li>
+            <span class="icon icon-lg i-lock-key" aria-hidden="true"></span>
+            <h3 class="title-3">アカウントは要りません</h3>
+            <p class="body-6">設定はこのPCの中だけ。パスワードやAPIキーは、Windowsの資格情報マネージャーにしまいます。</p>
+          </li>
+          <li>
+            <span class="icon icon-lg i-wifi-slash" aria-hidden="true"></span>
+            <h3 class="title-3">つなぐのは、使う連携だけ</h3>
+            <p class="body-6">YouTube・Twitch・Discord・カレンダー。連携とYouTube映像を使う時だけ、決まった宛先にだけ。</p>
+          </li>
+          <li>
+            <span class="icon icon-lg i-shield-check" aria-hidden="true"></span>
+            <h3 class="title-3">ゲームの中は、のぞきません</h3>
+            <p class="body-6">メモリーも通信も読まず、操作の自動化もしません。押した時に、決めたキーを送るだけ。</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- FAQ -->
+      <section class="panel panel-ink faq curve-top" id="faq" aria-labelledby="faq-title">
+        <p class="section-ja title-4">よくある質問</p>
+        <h2 class="section-en" id="faq-title">FAQ</h2>
+        <div class="faq-list">
+          <details>
+            <summary class="title-3">無料ですか？</summary>
+            <p class="body-6">無料です。個人でも仕事でも使えます。再配布・改変・解析はできません。詳しくは利用条件をご覧ください。</p>
+          </details>
+          <details>
+            <summary class="title-3">どんなモニターで使えますか？</summary>
+            <p class="body-6">メインとは別の、Windowsにつないだサブモニターならどれでも。横長（32:9）の画面に合わせた作りで、タッチがおすすめですが、マウスでも操作できます。</p>
+          </details>
+          <details>
+            <summary class="title-3">「PCが保護されました」と出ます</summary>
+            <p class="body-6">インストーラーに電子署名がまだないために出ます。「詳細情報」から「実行」を押してください。心配な時は、ダウンロードのページの SHA256SUMS.txt と、ファイルの値が一致するかを確かめられます。</p>
+          </details>
+          <details>
+            <summary class="title-3">ゲーム中に使っても大丈夫ですか？</summary>
+            <p class="body-6">デッキを押してもゲームのフォーカスは奪いません。ゲームのメモリーや通信は読まず、操作の自動化もしません。使ってよい範囲は、それぞれのゲームの規約に従ってください。</p>
+          </details>
+          <details>
+            <summary class="title-3">管理者で動くゲームに、キーが届きません</summary>
+            <p class="body-6">Windowsの仕組みで、通常の権限のアプリからは届きません。CTRL/02も管理者として起動すると届きます。「すべてのユーザー」に入れると、サインイン時に管理者で自動起動する登録もできます。</p>
+          </details>
+          <details>
+            <summary class="title-3">インターネットに何か送りますか？</summary>
+            <p class="body-6">設定した連携と、「YouTube映像」の部品を使う時だけ、決まった宛先にだけつなぎます。使い方の記録や、アクセス解析の送信はしません。</p>
+          </details>
+          <details>
+            <summary class="title-3">OBSやDiscordとはどうつなぎますか？</summary>
+            <p class="body-6">OBSはOBSに入っているWebSocketの機能で、DiscordはPCのDiscordアプリとつなぎます。どちらも編集画面の「連携」で設定します。</p>
+          </details>
+          <details>
+            <summary class="title-3">アンインストールは？</summary>
+            <p class="body-6">Windowsの「設定」の「アプリ」から削除できます。管理者の自動起動を登録していた時は、削除の途中で解除するかを聞きます。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- DOWNLOAD -->
+      <section class="panel panel-cyan final curve-top" id="download" aria-labelledby="final-title">
+        <p class="section-ja title-4">さあ、手元をアップデート</p>
+        <h2 class="section-en" id="final-title">GET CTRL/02</h2>
+        <p class="body-3">サブモニターを、操作デッキに。<br>無料で、今日から。</p>
+        <a class="cta-button cta-dark button-md" href="https://github.com/irodori-graph/ctrl02/releases/download/v1.1.0/CTRL02-1.1.0-setup-x64.exe">
+          <span class="icon i-download-simple" aria-hidden="true"></span>
+          Windows版をダウンロード
+        </a>
+        <p class="caption-5 final-note">Windows 10 / 11（64bit）・約7MB</p>
+        <p class="text-links caption-4"><a href="guide/">機能ガイド</a><a href="https://github.com/irodori-graph/ctrl02/releases/latest">リリースノート</a><a href="https://github.com/irodori-graph/ctrl02/blob/main/INSTALL_GUIDE.md">導入ガイド</a><a href="https://github.com/irodori-graph/ctrl02">GitHub</a></p>
+      </section>
+
+      <footer class="panel panel-ink footer">
+        <a class="wordmark" href="#top" aria-label="CTRL/02 トップへ">CTRL/02</a>
+        <ul class="footer-links caption-4" role="list">
+          <li><a href="https://github.com/irodori-graph/ctrl02/blob/main/LICENSE.md">利用条件</a></li>
+          <li><a href="https://github.com/irodori-graph/ctrl02/blob/main/INSTALL_GUIDE.md">導入ガイド</a></li>
+          <li><a href="https://github.com/irodori-graph/ctrl02/blob/main/THIRD_PARTY_NOTICES.md">第三者のライセンス</a></li>
+          <li><a href="https://github.com/irodori-graph/ctrl02/issues">不具合の報告</a></li>
+        </ul>
+        <p class="caption-5 footer-note">このサイトは、アクセス解析とCookieを使いません。</p>
+      </footer>
+    </main>
+
+    <!-- 右: メニューと縦の文字 -->
+    <aside class="side-rail">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+      <p class="rail-text caption-5">© 2026 CTRL/02</p>
+    </aside>
+  </div>
+
+  <!-- メニュー -->
+  <nav class="menu" id="menu" aria-label="メニュー" hidden>
+    <ul role="list">
+      <li><a href="#top"><span class="menu-en">TOP</span><span class="caption-1">トップ</span></a></li>
+      <li><a href="#features"><span class="menu-en">FEATURES</span><span class="caption-1">できること</span></a></li>
+      <li><a href="guide/"><span class="menu-en">GUIDE</span><span class="caption-1">機能ガイド</span></a></li>
+      <li><a href="#how"><span class="menu-en">HOW TO START</span><span class="caption-1">はじめかた</span></a></li>
+      <li><a href="#faq"><span class="menu-en">FAQ</span><span class="caption-1">よくある質問</span></a></li>
+      <li><a href="#download"><span class="menu-en">DOWNLOAD</span><span class="caption-1">ダウンロード</span></a></li>
+    </ul>
+  </nav>
+</body>
+</html>
