@@ -217,7 +217,10 @@ li {
   gap: var(--sp-100);
   min-width: 300px;
   padding: var(--sp-300) var(--sp-600);
+  border: 0;
   border-radius: 24px;
+  font-family: inherit;
+  cursor: pointer;
   background: #e9fcff;
   color: var(--on-accent);
   text-decoration: none;
@@ -1337,4 +1340,136 @@ li {
 }
 .not-found .body-3 {
   color: var(--muted);
+}
+
+/* ───── ダウンロードの入力画面（テスト期間中） ───── */
+.gate-open {
+  overflow: hidden;
+}
+.gate {
+  width: min(var(--column), calc(100vw - var(--sp-400)));
+  max-height: calc(100dvh - var(--sp-400));
+  margin: auto;
+  padding: var(--sp-500);
+  overflow-y: auto;
+  border: 1px solid var(--card-line);
+  border-radius: 32px;
+  background: var(--ink);
+  color: var(--text);
+}
+.gate::backdrop {
+  background: rgb(0 0 0 / 80%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+.gate[open] {
+  animation: gate-in 500ms var(--ease);
+}
+@keyframes gate-in {
+  from { opacity: 0; transform: translateY(16px); }
+}
+.gate-title {
+  font-family: "Doto", var(--font);
+  font-size: 2rem;
+  line-height: 1;
+  font-weight: 800;
+  padding-right: var(--sp-600);
+}
+.gate-close {
+  position: absolute;
+  top: var(--sp-300);
+  right: var(--sp-300);
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--card);
+  cursor: pointer;
+}
+.gate-close:hover {
+  background: var(--card-line);
+}
+.gate-close span {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 23px;
+  height: 2px;
+  border-radius: 9999px;
+  background: var(--text);
+  transform: rotate(45deg);
+}
+.gate-close span + span {
+  transform: rotate(-45deg);
+}
+.gate-form,
+.gate-done {
+  display: grid;
+  gap: var(--sp-200);
+  margin-top: var(--sp-300);
+}
+.gate-form[hidden],
+.gate-done[hidden] {
+  display: none;
+}
+.gate-lead,
+.gate-note,
+.gate-field span,
+.gate-done .body-6 {
+  color: var(--muted-ink);
+}
+.gate-field {
+  display: grid;
+  gap: var(--sp-75);
+}
+.gate-field input {
+  width: 100%;
+  height: 56px;
+  padding: 0 var(--sp-200);
+  border: 1px solid #5d7580;
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--text);
+  font: 500 1rem/1.5rem var(--font);
+}
+.gate-field input:focus-visible {
+  border-color: var(--accent);
+  border-radius: 16px;
+  outline-offset: 0;
+}
+.gate-field input[aria-invalid="true"] {
+  border-color: var(--live);
+}
+.gate-error {
+  color: #ff8097;
+}
+.gate-error:empty {
+  display: none;
+}
+.gate .cta-button {
+  width: 100%;
+  min-width: 0;
+  margin-top: var(--sp-75);
+}
+.gate .cta-button[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: progress;
+}
+.gate-done p:focus {
+  outline: 0;
+}
+@media (max-width: 480px) {
+  .gate {
+    padding: var(--sp-300);
+    border-radius: 24px;
+  }
+  .gate-close {
+    top: var(--sp-200);
+    right: var(--sp-200);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gate[open] {
+    animation: none;
+  }
 }
