@@ -15,10 +15,10 @@ CTRL/02は、Windowsのタッチ対応サブモニターを横長の操作デッ
 
 ## 2. インストール
 
-1. github.com/irodori-graph/ctrl02 の Releases のページから `CTRL02-<版>-setup-x64.exe` をダウンロードします。
+1. [紹介ページ](https://irodori-graph.github.io/ctrl02/)のボタンから `CTRL02-<版>-setup-x64.exe` をダウンロードします。いまはテスト期間中のため、お渡ししたIDとパスワードが要ります。
 2. ダウンロードしたファイルを開きます。最初に利用条件（LICENSE.md と同じ）が出るので、読んで「同意する」を押します。
 3. **「WindowsによってPCが保護されました」と出た時**: このインストーラーには電子署名がまだないため出ます。「詳細情報」を押し、「実行」を押してください。
-   - 心配な時は、同じページの `SHA256SUMS.txt` の値と、PowerShellで `Get-FileHash <ファイル名>` を実行して出た値が一致するかを確かめてください。
+   - 心配な時は、[Releases](https://github.com/irodori-graph/ctrl02/releases) のページにある、その版の `SHA256SUMS.txt` の値と、PowerShellで `Get-FileHash <ファイル名>` を実行して出た値が一致するかを確かめてください。
 4. 入れ方を選びます。
    - **自分だけ**（おすすめ）: 管理者の権限は要りません。入る場所は `%LOCALAPPDATA%\CTRL02` です。
    - **すべてのユーザー**: UACの確認が出ます。入る場所は `C:\Program Files\CTRL02` です。**サインイン時に管理者として自動で起動したい時（§4）は、こちらを選んでください。**

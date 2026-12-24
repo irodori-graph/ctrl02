@@ -4,7 +4,7 @@ Windowsのタッチ対応サブモニターを、横長の操作デッキにす�
 
 ## ダウンロード
 
-[紹介ページ](https://irodori-graph.github.io/ctrl02/)のボタンか、右の **Releases** から、いちばん新しい版の `CTRL02-<版>-setup-x64.exe` をダウンロードしてください。
+いまはテスト期間中です。[紹介ページ](https://irodori-graph.github.io/ctrl02/)のボタンを押し、お渡ししたIDとパスワードを入れると、`CTRL02-<版>-setup-x64.exe` をダウンロードできます。
 
 使い方は [機能ガイド](https://irodori-graph.github.io/ctrl02/guide/) にまとめています。
 
