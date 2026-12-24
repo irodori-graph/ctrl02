@@ -287,6 +287,7 @@ li {
   overflow: hidden;
   display: grid;
   grid-template-rows: 1fr auto;
+  gap: var(--sp-300);
   justify-items: center;
   padding: var(--sp-600) var(--sp-500) var(--sp-500);
 }
@@ -346,7 +347,7 @@ li {
 .brand-facts {
   color: var(--muted);
 }
-/* ボタンの下のテキストリンク（リリースノート・導入ガイド・GitHub） */
+/* ボタンの下のテキストリンク（機能ガイド・リリースノート・導入ガイド） */
 .text-links {
   display: flex;
   flex-wrap: wrap;
@@ -1471,5 +1472,25 @@ li {
 @media (prefers-reduced-motion: reduce) {
   .gate[open] {
     animation: none;
+  }
+}
+
+/* 高さの低いPCの画面: 左の面のリンクが下の段と重ならないように詰める。 */
+@media (min-width: 1101px) and (max-height: 760px) {
+  .brand-pane {
+    padding-block: var(--sp-300);
+  }
+  .brand-inner {
+    gap: var(--sp-100);
+  }
+  .brand-shot {
+    width: 72%;
+    margin-bottom: var(--sp-100);
+  }
+  .brand-title {
+    font-size: 4.5rem;
+  }
+  .brand-cta {
+    margin-top: var(--sp-300);
   }
 }

@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- site/tools/build-pages.mjs が作るページ。直接直さず、元の文書を直して作り直す。 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リリースノート ｜ CTRL/02</title>
+<meta name="description" content="CTRL/02の版ごとの変更点。">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://irodori-graph.github.io/ctrl02/releases/">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body class="page">
+<a class="skip-link button-sm" href="#main">本文へ移動</a>
+<header class="page-head">
+<a class="wordmark" href="../" aria-label="CTRL/02 トップへ">CTRL/02</a>
+<nav aria-label="ページ"><ul role="list"><li><a href="../guide/">機能ガイド</a></li><li><a href="../releases/" aria-current="page">リリースノート</a></li><li><a href="../install/">導入ガイド</a></li><li><a href="../terms/">利用条件</a></li><li><a href="../licenses/">ライセンス</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="page-title"><p lang="en">RELEASES</p><h1>リリースノート</h1></div>
+<div class="page-body">
+<nav class="page-toc" aria-label="目次"><ul role="list"><li><a href="#v1.1.0">1.1.0</a></li><li><a href="#v1.0.0">1.0.0</a></li></ul></nav>
+<article class="doc">
+<section class="release"><h2 id="v1.1.0">CTRL/02 1.1.0</h2>
+<p class="date">2026年12月23日</p>
+<p>CTRL/02 1.1.0 です。配信・Discord・YouTubeの部品を増やし、つなぎ方を簡単にしました。1.0.0で起きた「新しく入れるとデッキが出ない」不具合の修正も入っています。前の版を入れた方は、そのまま上から入れてください（設定は引き継がれます）。</p>
+<p>使い方は <a href="../guide/">機能ガイド</a> にまとめました。</p>
+<h3 id="r0-2">ダウンロード</h3>
+<ul><li><code>CTRL02-1.1.0-setup-x64.exe</code> … Windows 10 / 11（64bit）用のインストーラー。いまはテスト期間中のため、<a href="../">紹介ページ</a>でIDとパスワードを入れてダウンロードします</li>
+<li>SHA-256 … <code>8046566f221b8daf635ef002390ee129c369c66e088df699a50fcd95dace4d8d</code>（ダウンロードしたファイルが壊れていないかを確かめる値）</li></ul>
+<p>導入の手順は <a href="../install/">導入ガイド</a> を、使ってよい範囲は <a href="../terms/">利用条件</a> を見てください。</p>
+<h3 id="r0-5">新しくなったこと</h3>
+<ul><li><strong>配信ミキサー</strong>: OBSのマイクやデスクトップ音声を、1本ずつ上げ下げ・ミュートできます。</li>
+<li><strong>Discord</strong>: 人ごとの音量、自分の音の設定、登録したチャンネルへの出入り、参加者のアイコン。通話と登録したチャンネルのメッセージを読む部品も足しました。</li>
+<li><strong>YouTube映像</strong>: ブラウザでコピーした動画・再生リストを、デッキの「＋ コピーした動画を追加」で足せます。おすすめの動画も、デッキの中で流れます。</li>
+<li><strong>Twitchのコメント</strong>: ログインなしで、チャンネル名だけで読めます。</li>
+<li><strong>AIの利用量</strong>: ChatGPTのCodexとClaude Codeの残りを、このPCの記録から表示します（Claude Codeには別の準備が必要です）。</li>
+<li><strong>内蔵アイコン</strong>: 101種類になりました。</li>
+<li><strong>連携の画面</strong>: アプリごとのタブに分け、OBSにつながらない時の理由も出すようにしました。</li></ul>
+<h3 id="r0-7">直したこと（1.0.0から）</h3>
+<ul><li>新しく入れて、サブモニターを選んで保存しても、デッキが出ないことがある不具合。</li>
+<li>「管理者で自動起動を登録」「管理者の自動起動を解除」の画面で、文字化けしたエラーが出る不具合。</li></ul>
+<h3 id="r0-9">更新する前に</h3>
+<ul><li><strong>1.1.0で保存した設定は、1.0の版では読めません。</strong> 戻す可能性がある方は、先に <code>%APPDATA%\com.irodorigraph.ctrl02</code> をコピーしておいてください。</li>
+<li>Discordを使っていた方は、「連携 › Discord」で「Discordで許可」をもう一度押してください（メッセージを読む許可が増えたため）。</li></ul>
+<h3 id="r0-11">知っておいてほしいこと</h3>
+<ul><li><strong>「WindowsによってPCが保護されました」が出ます。</strong> このインストーラーには電子署名がまだありません。「詳細情報」を押し、「実行」を押すと進めます。</li>
+<li>新しい部品は、実際のPCや連携先での確認がまだ十分ではありません。動かない所があれば、<a href="https://ctrl02-download.irodori-graph.workers.dev/feedback">感想フォーム</a>で教えてください。</li>
+<li>自動更新はまだありません。新しい版は、紹介ページからダウンロードして上から入れてください。</li></ul></section>
+<section class="release"><h2 id="v1.0.0">CTRL/02 1.0.0</h2>
+<p class="date">2026年12月14日</p>
+<p>CTRL/02 の最初のリリースです。Windowsのタッチ対応サブモニターを、横長の操作デッキにするアプリです。タッチしても、メインで使っているアプリのフォーカスを奪いません。</p>
+<h3 id="r1-1">ダウンロード</h3>
+<ul><li>この版の配布は終わりました。新しい版は、<a href="../">紹介ページ</a>からダウンロードできます（いまはテスト期間中のため、IDとパスワードが要ります）</li></ul>
+<p>導入の手順は <a href="../install/">導入ガイド</a> を、使ってよい範囲は <a href="../terms/">利用条件</a> を見てください。</p>
+<h3 id="r1-4">初めて入れる時に知っておいてほしいこと</h3>
+<ul><li><strong>「WindowsによってPCが保護されました」が出ます。</strong> このインストーラーには電子署名がまだありません。「詳細情報」を押し、「実行」を押すと進めます。</li>
+<li><strong>最初に利用条件が出ます。</strong> 無料で使えます。再配布・改変・解析はできません。</li>
+<li><strong>入れ方を選べます。</strong> 「自分だけ」（管理者の権限は要りません、<code>%LOCALAPPDATA%\CTRL02</code>）か、「すべてのユーザー」（UACの確認が出ます、<code>C:\Program Files\CTRL02</code>）です。サインイン時に管理者として自動で起動したい人は「すべてのユーザー」を選んでください。</li>
+<li><strong>WebView2</strong> が無いPCでは、インストールの途中でMicrosoftから自動で入れます（インターネット接続が必要です）。</li>
+<li>初めて起動すると編集画面が開きます。デッキを置くサブモニターを選んで「保存」すると、デッキが出ます。HOMEには見本のページが入っています。</li></ul>
+<h3 id="r1-6">できること</h3>
+<ul><li><strong>操作ボタン</strong>: ショートカットキー、文字入力（定型文・パスワード）、アプリやWebページを開く、マクロ、ページ・プロファイルの切り替え、OBSの操作</li>
+<li><strong>部品</strong>: 時計・カレンダー・タイマー・PC状態・周辺機器の電池・予定表、音量ミキサー（アプリごと）・メディアプレイヤー・出力ピークメーター・YouTube、配信コントロール・OBS・音声入力のミュート・配信コメント（YouTube / Twitch）、Discordのボイス、FF14向けの部品</li>
+<li><strong>プロファイル</strong>: 前面のアプリに合わせて自動で切り替え（AUTO）。左端から引き出す一覧からも選べます</li>
+<li><strong>見た目</strong>: HUD（暗い面とシアンの光）と Soft（白いデスク向けの柔らかい凹凸）の2つのテーマ。プロファイルごとに背景とテーマを変えられます</li>
+<li><strong>横スクロール</strong>: 「自由」と、1ページずつ送る「ページ送り」から選べます</li></ul>
+<h3 id="r1-8">通信と保存について</h3>
+<ul><li>インターネットへつなぐのは、自分で設定した連携を使う時だけです。宛先はコードで決めた次の所だけです: YouTube Data API、Twitch（ログイン・API・チャット）、Discord（ログインのトークン交換）、Google・Outlook・iCloudのカレンダー。ほかに、同じPCのOBS・Discordアプリとつながります。</li>
+<li>APIキー・ログイン情報・パスワード・カレンダーのアドレスは、Windowsの資格情報マネージャーにだけ保存します。設定ファイルや書き出しには入りません。</li>
+<li>利用状況の送信や広告はありません。</li></ul>
+<h3 id="r1-10">わかっている制限</h3>
+<ul><li>最初の版なので、確かめたPCの組み合わせはまだ少ないです。動かない所があれば、<a href="https://ctrl02-download.irodori-graph.workers.dev/feedback">感想フォーム</a>で教えてください。</li>
+<li>管理者として動くアプリ（FF14など）へキーを送るには、CTRL/02も管理者として起動します。「すべてのユーザー」向けに入れた時は、スタートメニューの「CTRL02」フォルダーから、サインイン時に管理者として起動する登録ができます（「自分だけ」の場所は管理者でなくても書き換えられるので、安全のため登録できません）。</li>
+<li>Discordのボイスの読み取りは、Discordの「App Testers」に自分を入れた自分用アプリでだけ使えます（Discordの制限）。</li>
+<li>自動更新はまだありません。新しい版は、紹介ページからダウンロードして上から入れてください。設定はそのまま引き継がれます。</li></ul></section>
+</article>
+</div>
+</main>
+<footer class="page-foot"><a href="../">CTRL/02の紹介へ戻る</a><p>© 2026 CTRL/02</p></footer>
+</body>
+</html>
